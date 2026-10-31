@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Royal Odontologia | Social Media</title>
-<meta name="description" content="Relatório de social media da Royal Odontologia, setembro de 2026: Instagram, público, cliques no WhatsApp, faturamento por origem e meta mensal.">
+<meta name="description" content="Relatório de social media da Royal Odontologia, outubro de 2026 comparado com setembro: Instagram, público, comparecimentos, faturamento por origem e meta mensal.">
 <meta name="theme-color" content="#08120e">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Royal Odontologia | Relatório de Social Media">
-<meta property="og:description" content="Setembro de 2026: desempenho do Instagram, público, WhatsApp, faturamento por origem e meta mensal.">
+<meta property="og:description" content="Outubro de 2026 comparado com setembro: Reels, público, comparecimentos, faturamento por origem e meta mensal.">
 <meta property="og:image" content="https://i.imgur.com/MoRvBto.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="https://i.imgur.com/MoRvBto.png">
@@ -119,6 +119,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .kpi .lab svg{width:15px;height:15px;color:var(--brand);flex-shrink:0}
 .kpi .v{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,44px);font-weight:600;line-height:1;margin-top:9px;color:var(--accent)}
 .kpi .v.g{color:var(--brand)}
+.kpi .v:has([data-fmt="brl"]){font-size:clamp(23px,2.6vw,33px);white-space:nowrap;line-height:1.15}
 .kpi .sub{font-size:12px;margin-top:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .delta{display:inline-flex;align-items:center;gap:3px;font-weight:800;font-size:12px;padding:2px 8px;border-radius:999px}
 .delta.flat{color:var(--text-dim);background:var(--track)}
@@ -171,7 +172,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .ig__hl .h{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;min-width:0}
 .ig__hl .h .ring{width:50px;height:50px;border-radius:50%;background:var(--ig-surface);border:1px solid var(--ig-line);display:grid;place-items:center;color:var(--brand)}
 .ig__hl .h .ring svg{width:22px;height:22px}
-.ig__hl .h span{font-size:9px;color:var(--ig-text);max-width:100%;text-align:center;white-space:normal;line-height:1.12;word-break:break-word}
+.ig__hl .h span{font-size:8.5px;color:var(--ig-text);max-width:calc(100% + 6px);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.02em;line-height:1.2}
 .ig__tabs{display:flex;border-top:1px solid var(--ig-line)}
 .ig__tabs .t{flex:1;display:grid;place-items:center;padding:8px 0;color:var(--ig-dim)}
 .ig__tabs .t.on{color:var(--ig-text);border-top:1.5px solid var(--ig-text);margin-top:-1px}
@@ -229,14 +230,6 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .slope-legend .chip.off{opacity:.4}
 .slope-legend .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .paired{display:none;flex-direction:column;gap:16px}
-.paired .pc .nm{font-size:12.5px;font-weight:700;margin-bottom:7px;display:flex;align-items:center;gap:7px}
-.paired .pc .nm i{width:10px;height:10px;border-radius:3px}
-.paired .pc .bars{display:flex;flex-direction:column;gap:6px}
-.paired .pc .b{display:grid;grid-template-columns:52px 1fr auto;gap:9px;align-items:center;font-size:11.5px}
-.paired .pc .b .mn{color:var(--text-faint);font-weight:600}
-.paired .pc .b .tk{height:11px;border-radius:6px;background:var(--track);overflow:hidden}
-.paired .pc .b .fl{height:100%;border-radius:6px;width:0;transition:width 2.1s var(--ease)}
-.paired .pc .b .vv{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 
 /* ===== TRABALHO cards ===== */
 .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(12px,1.6vw,18px)}
@@ -297,12 +290,12 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 @media(prefers-reduced-motion:reduce){
   html:not([data-motion="on"]) *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   html:not([data-motion="on"]) .reveal{opacity:1;transform:none}
-  html:not([data-motion="on"]) .hbar .fill,html:not([data-motion="on"]) .pbar .fill,html:not([data-motion="on"]) .paired .fl,html:not([data-motion="on"]) .mmet .fl,html:not([data-motion="on"]) .agebar .seg{width:var(--w)!important}
+  html:not([data-motion="on"]) .hbar .fill,html:not([data-motion="on"]) .pbar .fill,html:not([data-motion="on"]) .paired .fl,html:not([data-motion="on"]) .mmet .fl,html:not([data-motion="on"]) .mb-r .fl{width:var(--w)!important}
 }
 
 /* ===== v5/v6 adições ===== */
-:root,:root[data-theme="dark"]{--c-ago:#5b9bd5;--c-set:#2fb488;--c-fem:#e45a99;--c-mas:#62a9f1;--pos:#3fd39f;--neg:#ef8378;}
-:root[data-theme="light"]{--c-ago:#1767b2;--c-set:#08664d;--c-fem:#b52668;--c-mas:#1767b2;--pos:#0a7a52;--neg:#c0392b;}
+:root,:root[data-theme="dark"]{--m-ago:#8a9aa8;--m-set:#5b9bd5;--m-out:#2fb488;--c-ago:#8a9aa8;--c-set:#5b9bd5;--c-fem:#e45a99;--c-mas:#62a9f1;--pos:#3fd39f;--neg:#ef8378;}
+:root[data-theme="light"]{--m-ago:#5e7380;--m-set:#1767b2;--m-out:#08664d;--c-ago:#5e7380;--c-set:#1767b2;--c-fem:#b52668;--c-mas:#1767b2;--pos:#0a7a52;--neg:#c0392b;}
 /* indicadores de variação usam tokens por tema */
 .delta.up{color:var(--pos);background:color-mix(in srgb,var(--pos) 15%,transparent)}
 .delta.down{color:var(--neg);background:color-mix(in srgb,var(--neg) 15%,transparent)}
@@ -312,19 +305,6 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .monthleg .ml{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--text-dim)}
 .monthleg .ml i{width:13px;height:13px;border-radius:4px}
 
-/* resumo mensal: cards com barras pareadas */
-.msum{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,1.4vw,16px)}
-.mmet{padding:16px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line-soft)}
-.mmet .t{font-size:12px;font-weight:700;color:var(--text-dim);display:flex;align-items:center;gap:6px;min-height:32px}
-.mmet .t svg{width:14px;height:14px;color:var(--brand);flex-shrink:0}
-.mmet .pair{display:flex;flex-direction:column;gap:7px;margin-top:12px}
-.mmet .pr{display:flex;align-items:center;gap:8px}
-.mmet .pr .mn{font-size:10px;font-weight:700;color:var(--text-faint);width:26px;flex-shrink:0}
-.mmet .pr .tk{flex:1;height:12px;border-radius:7px;background:var(--track);overflow:hidden;min-width:0}
-.mmet .pr .fl{height:100%;border-radius:7px;width:0;transition:width 1.5s var(--ease)}
-.mmet .pr .vv{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
-.mmet .dif{margin-top:11px;padding-top:10px;border-top:1px solid var(--line-soft);font-size:11.5px;color:var(--text-dim);display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-.mmet .cov{font-size:10px;color:var(--text-faint);margin-top:6px}
 
 /* público: donut gênero */
 .donutwrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
@@ -334,12 +314,6 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .donut-leg .r{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--text-dim)}
 .donut-leg .r i{width:12px;height:12px;border-radius:4px;flex-shrink:0}
 .donut-leg .r b{color:var(--text);margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
-/* idade: barras empilhadas horizontais */
-.agebar{display:flex;flex-direction:column;gap:12px}
-.agebar .row{display:grid;grid-template-columns:52px 1fr;gap:11px;align-items:center}
-.agebar .lbl{font-size:12px;color:var(--text-dim);font-weight:700}
-.agebar .stack{display:flex;height:20px;border-radius:7px;overflow:hidden;background:var(--track)}
-.agebar .seg{height:100%;width:0;transition:width 2.1s var(--ease);display:flex;align-items:center;justify-content:flex-end;padding-right:5px;font-size:9.5px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden}
 
 /* ctrl-row + replay */
 .ctrl-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
@@ -363,7 +337,6 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 /* ANIMAÇÃO: gráficos escondem traço/altura até tocar a tela */
 .anim .line-path,.anim .slope-line{stroke-dashoffset:var(--len,1000)}
 .anim .dot,.anim .slope-dot,.anim .slope-lab{opacity:0}
-@media(max-width:900px){.msum{grid-template-columns:repeat(2,1fr)}}
 /* ===== CELULARES no mobile: dois lado a lado, compactos ===== */
 @media(max-width:900px){
   .phones{grid-template-columns:1fr 1fr;grid-template-areas:'band band' 'before after';gap:12px;align-items:start}
@@ -435,6 +408,66 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 .see-all svg{width:14px;height:14px;transition:transform .3s var(--ease)}
 .see-all[aria-expanded="true"] svg{transform:rotate(180deg)}
 
+/* ===== BARRAS POR MÊS (comparação mês a mês) ===== */
+.mbars{display:flex;flex-direction:column;gap:15px}
+.paired.mbars{display:none}
+.chart .delta svg{width:11px;height:11px;flex-shrink:0}
+.delta{white-space:nowrap}
+@media(max-width:640px){.paired.mbars{display:flex}}
+.mb-h{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;margin-bottom:6px;min-width:0}
+.mb-h i{width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.mb-h .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mb.hl .mb-h .nm{color:var(--brand)}
+.mb-h .delta,.mb-h .mb-tag{margin-left:auto;flex-shrink:0}
+.mb-tag{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--track);color:var(--text-dim);white-space:nowrap}
+.mb-tag.gold{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.mb-r{display:grid;grid-template-columns:34px 1fr minmax(70px,auto);gap:9px;align-items:center;font-size:11.5px}
+.mb-r+.mb-r{margin-top:5px}
+.mb-r .mn{color:var(--text-faint);font-weight:700}
+.mb-r .tk{height:10px;border-radius:6px;background:var(--track);overflow:hidden}
+.mb-r .fl{height:100%;border-radius:6px;width:0;transition:width 2.1s var(--ease)}
+.mb-r .vv{font-weight:800;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mb-r .vv.na{color:var(--text-faint);font-weight:600}
+.monthleg .ml i{flex-shrink:0}
+.sub-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:clamp(26px,3.6vw,40px) 0 14px}
+.sub-h h3{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,30px);font-weight:600;line-height:1.05}
+.sub-h span{font-size:12px;color:var(--text-faint)}
+/* capas reais dos destaques */
+.ig__hl .h .ring.img{padding:2px;background:var(--ig-bg);border:1.5px solid var(--ig-line);overflow:hidden}
+.ig__hl .h .ring.img img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+/* meta: comparação com o mês anterior */
+.mfact .cmpm{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--text-dim);margin-top:4px}
+.kpis.k3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.kpis.k3{grid-template-columns:repeat(2,1fr)}}
+/* ===== LINHAS MENSAIS ===== */
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(14px,2vw,22px)}
+.lpanel .big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 4px}
+.lpanel .big b{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.2vw,34px);font-weight:600;line-height:1;color:var(--accent)}
+.lpanel .big b.g{color:var(--brand)}
+.lpanel .big span{font-size:11.5px;color:var(--text-faint)}
+.lchart{margin-top:6px}
+.lchart text{font-family:'Manrope',system-ui,sans-serif}
+/* ===== PIZZAS ===== */
+.pies{display:flex;align-items:center;gap:clamp(16px,3vw,30px);flex-wrap:wrap}
+.pie-col{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pie-col svg{display:block;height:auto}
+.pie-col .pm{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 11px;border-radius:999px}
+.pie-col.main .pm{background:color-mix(in srgb,var(--m-out) 18%,transparent);color:var(--m-out)}
+.pie-col.prev .pm{background:color-mix(in srgb,var(--m-set) 18%,transparent);color:var(--m-set)}
+.pie-col.prev{opacity:.95}
+.pies>*{min-width:0}
+.pie-leg{display:flex;flex-direction:column;gap:9px;flex:1 1 220px;min-width:min(100%,210px)}
+.pie-leg .r{display:grid;grid-template-columns:12px 1fr auto auto;gap:9px;align-items:center;font-size:12.5px;color:var(--text-dim)}
+.pie-leg .r i{width:12px;height:12px;border-radius:4px}
+.pie-leg .r b{color:var(--text);font-weight:800;font-variant-numeric:tabular-nums;text-align:right;min-width:46px}
+.pie-leg .r small{color:var(--text-faint);font-weight:600;font-variant-numeric:tabular-nums;text-align:right;min-width:62px}
+.pie-leg .hd{display:grid;grid-template-columns:12px 1fr auto auto;gap:9px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint)}
+.pie-leg .hd span:nth-child(3){min-width:46px;text-align:right;color:var(--m-out)}
+.pie-leg .hd span:nth-child(4){min-width:62px;text-align:right;color:var(--m-set)}
+/* ===== ENTREGAS DO MÊS (calendário) ===== */
+.wcard .dt{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.wcard .dt svg{width:12px;height:12px}
+.work-sum{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 /* ===== MEDIDOR DE META ===== */
 .metawrap{display:grid;grid-template-columns:minmax(300px,1fr) 1fr;gap:clamp(16px,2.4vw,30px);align-items:center}
 .gauge svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;overflow:visible}
@@ -470,22 +503,32 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 <main id="conteudo">
 <section class="hero" id="top">
   <div class="eyebrow">
-    <span class="pill"><i></i>Parcial até 30/09</span>
-    <span class="dt">Setembro de 2026</span>
+    <span class="pill"><i></i>Outubro · atualizado em 30/10</span>
+    <span class="dt">Comparativo com setembro de 2026</span>
   </div>
   <h1>Royal Odontologia <em>Social Media</em></h1>
 </section>
 
 <!-- 1. VISÃO GERAL -->
 <section class="section" id="visao">
-  <div class="sec-h reveal"><div class="k">Visão geral</div><h2>Panorama do mês</h2><p>Comparação entre agosto completo e o período disponível de setembro. As séries do Instagram refletem o desempenho total da conta, sem separar orgânico de pago.</p></div>
+  <div class="sec-h reveal"><div class="k">Visão geral</div><h2>Panorama de outubro</h2><p>Outubro comparado com setembro, os dois meses completos. Seguidores, faturamento, meta e resultado do Instagram Orgânico.</p></div>
   <div class="kpis" id="kpisVisao"></div>
-  <div class="obs reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Agosto cobre 01 a 31. Setembro cobre 01 a 30, com 30/09 sinalizado como coleta parcial no Instagram. O crescimento de seguidores compara o perfil de 2.400 para 2.563.</span></div>
+  <div class="grid2 reveal" style="margin-top:clamp(16px,2.2vw,24px)">
+    <div class="panel lpanel">
+      <div class="panel__h"><h3>Seguidores mês a mês</h3><span class="rec">total no fim do mês</span></div>
+      <div class="chart lchart" id="lnSeg"></div>
+    </div>
+    <div class="panel lpanel">
+      <div class="panel__h"><h3>Faturamento x meta</h3><span class="rec">setembro e outubro</span></div>
+      <div class="chart lchart" id="lnFat"></div>
+    </div>
+  </div>
+  <div class="obs reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Instagram: insights exportados de 29/09 a 29/10, tratados como outubro. Comercial: leads fechados até 30/10 e comparecimentos registrados pelo CRC.</span></div>
 </section>
 
 <!-- 2. EVOLUÇÃO DO PERFIL -->
 <section class="section" id="perfil">
-  <div class="sec-h reveal"><div class="k">Evolução do perfil</div><h2>Antes e depois</h2><p>Comparação visual do perfil. O estado anterior é uma reconstrução a partir dos dados registrados; o atual reproduz o perfil conforme os prints.</p></div>
+  <div class="sec-h reveal"><div class="k">Evolução do perfil</div><h2>Antes e depois</h2><p>Comparação visual do perfil. O estado anterior é uma reconstrução a partir dos dados registrados; o atual reproduz o perfil com as capas dos destaques.</p></div>
   <div class="phones reveal">
     <div class="phone-col">
       <span class="phone-tag before">Antes</span>
@@ -503,174 +546,198 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
     </div>
   </div>
   <div class="cmp-strip reveal" data-st style="--d:80ms">
-    <div class="cmp"><b class="count" data-to="163" data-prefix="+">+0</b><span>seguidores (+6,8%)</span></div>
-    <div class="cmp"><b>16</b><span>perfis a menos sendo seguidos</span></div>
-    <div class="cmp"><b class="count" data-to="10">0</b><span>Reels de teste em avaliação</span></div>
-    <div class="cmp"><b>Sim</b><span>acervo revisado</span></div>
+    <div class="cmp"><b class="count" data-to="283" data-prefix="+">+0</b><span>seguidores em outubro (+11,0%)</span></div>
+    <div class="cmp"><b class="count" data-to="446" data-prefix="+">+0</b><span>desde o início (+18,6%)</span></div>
+    <div class="cmp"><b class="count" data-to="8">0</b><span>Reels publicados em outubro</span></div>
+    <div class="cmp"><b class="count" data-to="5">0</b><span>destaques com capas da identidade</span></div>
   </div>
   <div class="reels-note reveal">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
-    <p><b>Revisão do acervo.</b> Remoção de conteúdos apontados pela equipe como problemáticos para a distribuição. As publicações visíveis passaram de 42 para 39. Os 10 Reels de teste seguem em avaliação e não entram como publicações do feed.</p>
+    <p><b>Reels de outubro.</b> Oito Reels publicados no período, com 190 compartilhamentos e 170 salvamentos. O detalhamento está na seção do Instagram.</p>
   </div>
 </section>
 
 <!-- 3. DESEMPENHO DO INSTAGRAM -->
 <section class="section" id="instagram">
-  <div class="sec-h reveal"><div class="k">Desempenho do Instagram</div><h2>Agosto e setembro</h2><p>Séries do Meta Business Suite. Cada métrica compara os dois meses lado a lado. As séries refletem o desempenho total da conta, sem separar orgânico de pago.</p></div>
-  <div class="monthleg reveal"><span class="ml"><i style="background:var(--c-ago)"></i>Agosto</span><span class="ml"><i style="background:var(--c-set)"></i>Setembro</span></div>
-  <div class="msum reveal" id="msum"></div>
-  <div class="panel reveal" style="margin-top:clamp(16px,2.2vw,24px)">
-    <div class="panel__h">
-      <h3>Evolução diária</h3>
-      <div class="tabs" id="tabMetric" role="group" aria-label="Métrica do gráfico" style="margin-left:auto"></div>
-    </div>
-    <div class="panel__s">Visualização complementar. Agosto e setembro sobrepostos por dia do mês.</div>
-    <div class="chart anim" id="chartIG"></div>
-    <div class="ctrl-row"><div class="legend-row" id="legIG"></div><button class="replay" data-anim="chartIG">Rever animação</button></div>
-    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span id="igObs"></span></div>
-  </div>
+  <div class="sec-h reveal"><div class="k">Desempenho do Instagram</div><h2>Reels de outubro</h2><p>Insights exportados do Edits para o período de 29/09 a 29/10. Os números agregam reels e posts, conforme a exportação.</p></div>
+  <div class="kpis reveal" id="kpisReels"></div>
+  <div class="obs reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Rótulos e valores reproduzidos como saíram na exportação. Ela não traz série diária nem os totais da conta, por isso esses números não são comparados com as métricas da conta abaixo.</span></div>
+
+  <div class="sub-h reveal"><h3>Métricas da conta mês a mês</h3><span>Meta Business Suite, conta inteira</span></div>
+  <div class="lgrid reveal" id="igLines"></div>
+  <div class="obs reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Outubro aparece como "sem dado" nas métricas da conta porque a exportação recebida traz apenas os Reels. Alcance é a soma do alcance diário. Seguidores mostra o total no fim de cada mês.</span></div>
 </section>
 
 <!-- 3b. QUEM ACOMPANHA A ROYAL -->
 <section class="section" id="publico">
-  <div class="sec-h reveal"><div class="k">Quem acompanha a Royal</div><h2>Público seguidor</h2><p>Distribuição dos seguidores do Instagram por gênero, faixa etária e cidade. Base de 2.563 seguidores. Não se refere a contas alcançadas nem aos cliques do WhatsApp.</p></div>
+  <div class="sec-h reveal"><div class="k">Quem acompanha a Royal</div><h2>Público seguidor</h2><p>Seguidores do Instagram por gênero, faixa etária e cidade, setembro comparado com outubro. Base de 2.563 seguidores em setembro e 2.846 em outubro.</p></div>
   <div class="grid2 reveal">
     <div class="panel">
       <div class="panel__h"><h3>Gênero</h3><span class="rec">% dos seguidores</span></div>
-      <div class="chart donutwrap" id="genero" style="margin-top:8px"></div>
+      <div class="panel__s">Outubro em destaque e setembro ao lado, para comparar.</div>
+      <div class="chart pies" id="genero" style="margin-top:6px"></div>
     </div>
     <div class="panel">
-      <div class="panel__h"><h3>Faixa etária</h3><span class="rec">por gênero</span></div>
-      <div class="panel__s">Barras empilhadas por faixa. Mulheres e homens somam 100% do total de seguidores.</div>
-      <div class="chart" id="idade" style="margin-top:4px"></div>
-      <div class="legend-row"><span class="lg"><i style="background:var(--c-fem)"></i>Mulheres</span><span class="lg"><i style="background:var(--c-mas)"></i>Homens</span></div>
+      <div class="panel__h"><h3>Faixa etária</h3><span class="rec">% dos seguidores</span></div>
+      <div class="panel__s">Total de cada faixa, mulheres e homens somados.</div>
+      <div class="chart pies" id="idadePie" style="margin-top:6px"></div>
     </div>
   </div>
-  <div class="panel reveal" style="margin-top:clamp(16px,2.2vw,24px)">
+  <div class="panel reveal lpanel" style="margin-top:clamp(16px,2.2vw,24px)">
+    <div class="panel__h"><h3>Faixa etária mês a mês</h3><span class="rec">% dos seguidores</span></div>
+    <div class="panel__s">Uma linha por faixa, de setembro para outubro. Passe o cursor nos pontos para ver os valores.</div>
+    <div class="chart lchart" id="idadeLn"></div>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>A faixa de 13 a 17 anos aparece só na exportação de outubro (0,2%).</span></div>
+  </div>
+  <div class="monthleg reveal" style="margin-top:clamp(20px,2.8vw,30px)"><span class="ml"><i style="background:var(--m-set)"></i>Setembro</span><span class="ml"><i style="background:var(--m-out)"></i>Outubro</span></div>
+  <div class="panel reveal">
     <div class="panel__h"><h3>Principais cidades</h3><span class="rec">% dos seguidores</span></div>
-    <div class="chart hbar" id="cidPublico" style="margin-top:8px"></div>
-    <div class="city-more" id="cidPublicoMore" inert><div class="hbar"></div></div>
-    <button class="see-all" id="cidPublicoBtn" aria-expanded="false" aria-controls="cidPublicoMore"><span class="txt">Ver todas as cidades</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
-    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Padrão Cidade - UF, como informado pela fonte. As dez cidades listadas somam 90,5%; as demais formam 9,5%. País: Brasil 98,1% dos seguidores.</span></div>
+    <div class="panel__s">As cinco cidades informadas na exportação de outubro.</div>
+    <div class="chart mbars" id="cidPublico" style="margin-top:4px"></div>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Em setembro a cidade aparecia como Planaltina - GO; em outubro, apenas Planaltina. País: Brasil passou de 98,1% para 99,8% dos seguidores.</span></div>
   </div>
 </section>
 
 <!-- 4. ATENDIMENTO PELO WHATSAPP -->
 <section class="section" id="whatsapp">
-  <div class="sec-h reveal"><div class="k">Atendimento pelo WhatsApp</div><h2>Cliques no link</h2><p>Link wa.link/royal-odontologia. Recorte de 01 a 30/09/2026.</p></div>
-  <div class="kpis reveal" id="kpisWpp" style="grid-template-columns:repeat(3,1fr)"></div>
+  <div class="sec-h reveal"><div class="k">Atendimento pelo WhatsApp</div><h2>Cliques no link</h2><p>Link wa.link/royal-odontologia. Outubro (01 a 30/10) comparado com setembro (01 a 30/09).</p></div>
+  <div class="kpis reveal" id="kpisWpp"></div>
+  <div class="panel reveal lpanel" style="margin-top:clamp(16px,2.2vw,24px)">
+    <div class="panel__h"><h3>Cliques por mês</h3><span class="rec">total mensal</span></div>
+    <div class="chart lchart" id="lnWpp"></div>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Cliques no link, não pessoas únicas, conversas ou vendas. O link passou a ser medido em setembro.</span></div>
+  </div>
+  <div class="monthleg reveal" style="margin-top:clamp(20px,2.8vw,30px)"><span class="ml"><i style="background:var(--m-set)"></i>Setembro</span><span class="ml"><i style="background:var(--m-out)"></i>Outubro</span></div>
+  <div class="grid2 reveal">
+    <div class="panel">
+      <div class="panel__h"><h3>Dispositivos</h3><span class="rec">cliques</span></div>
+      <div class="chart mbars" id="hDisp" style="margin-top:6px"></div>
+    </div>
+    <div class="panel">
+      <div class="panel__h"><h3>Sistemas operacionais</h3><span class="rec">cliques</span></div>
+      <div class="chart mbars" id="hSO" style="margin-top:6px"></div>
+    </div>
+  </div>
+  <div class="grid2 reveal" style="margin-top:clamp(16px,2.2vw,24px)">
+    <div class="panel">
+      <div class="panel__h"><h3>Fontes de tráfego</h3><span class="rec">outubro · % dos cliques</span></div>
+      <div class="panel__s">De onde veio o clique no link. A exportação de setembro não trazia esse dado.</div>
+      <div class="chart hbar" id="hFonte" style="margin-top:6px"></div>
+    </div>
+    <div class="panel">
+      <div class="panel__h"><h3>Países</h3><span class="rec">cliques</span></div>
+      <div class="chart mbars" id="hPais" style="margin-top:6px"></div>
+    </div>
+  </div>
   <div class="panel reveal" style="margin-top:clamp(16px,2.2vw,24px)">
-    <div class="panel__h"><h3>Evolução dos cliques</h3><div class="tabs" id="tabWpp" role="group" aria-label="Série de cliques" style="margin-left:auto"><button type="button" class="on" data-s="dia" aria-pressed="true">Diários</button><button type="button" data-s="acum" aria-pressed="false">Acumulados</button></div></div>
-    <div class="chart anim" id="chartWpp"></div>
-    <div class="ctrl-row"><span></span><button class="replay" data-anim="chartWpp">Rever animação</button></div>
-    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Cliques no link, não pessoas únicas, conversas ou vendas. Total de 81 cliques no período.</span></div>
-  </div>
-  <div class="grid2 reveal" style="margin-top:clamp(16px,2.2vw,24px)">
-    <div class="panel">
-      <div class="panel__h"><h3>Dispositivos</h3><span class="rec">% dos cliques</span></div>
-      <div class="chart hbar" id="hDisp" style="margin-top:6px"></div>
-    </div>
-    <div class="panel">
-      <div class="panel__h"><h3>Sistemas operacionais</h3><span class="rec">% dos cliques</span></div>
-      <div class="chart hbar" id="hSO" style="margin-top:6px"></div>
-    </div>
-  </div>
-  <div class="grid2 reveal" style="margin-top:clamp(16px,2.2vw,24px)">
-    <div class="panel">
-      <div class="panel__h"><h3>Cidades</h3><span class="rec">DF reunido em Brasília - DF</span></div>
-      <div class="chart hbar" id="hCidade" style="margin-top:6px"></div>
-      <div class="city-more" id="hCidadeMore" inert><div class="hbar"></div></div>
-      <button class="see-all" id="hCidadeBtn" aria-expanded="false" aria-controls="hCidadeMore"><span class="txt">Ver todas as cidades</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
-    </div>
-    <div class="panel">
-      <div class="panel__h"><h3>Países</h3></div>
-      <div class="chart hbar" id="hPais" style="margin-top:6px"></div>
-      <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Brasil e Estados Unidos registrados no período. Blocos de país, cidade, dispositivo e sistema são distribuições distintas e podem não somar exatamente o total de cliques.</span></div>
-    </div>
+    <div class="panel__h"><h3>Cidades</h3><span class="rec">outubro · % dos cliques</span></div>
+    <div class="chart hbar" id="hCidade" style="margin-top:6px"></div>
+    <div class="city-more" id="hCidadeMore" inert><div class="hbar"></div></div>
+    <button class="see-all" id="hCidadeBtn" aria-expanded="false" aria-controls="hCidadeMore"><span class="txt">Ver todas as cidades</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span id="wppCidObs"></span></div>
   </div>
 </section>
 
 <!-- 5. RESULTADOS COMERCIAIS -->
 <section class="section" id="comercial">
-  <div class="sec-h reveal"><div class="k">Resultados comerciais</div><h2>Faturamento e meta</h2></div>
+  <div class="sec-h reveal"><div class="k">Resultados comerciais</div><h2>Faturamento e meta</h2><p>Outubro comparado com setembro, por origem do lead.</p></div>
   <div class="credit reveal">
     <div class="av">V</div>
-    <div><span>Levantamento e consolidação dos leads por <b>Verônica Cristina</b>.</span><small>Líder do CRC, Central de Relacionamento ao Cliente. Setembro de 2026, <span data-bind="qtd">62</span> leads fechados.</small></div>
+    <div><span>Leads e comparecimentos registrados pelo CRC, liderado por <b>Verônica Cristina</b>.</span><small>Central de Relacionamento ao Cliente. Outubro de 2026, <span data-bind="qtd">62</span> leads fechados e <span data-bind="comp">109</span> comparecimentos agendados pelo CRC.</small></div>
   </div>
 
   <!-- META BATIDA -->
   <div class="panel reveal" id="meta">
     <div class="panel__h"><h3>Meta mensal</h3><span class="rec">meta de <span data-bind="metaK">R$ 300 mil</span></span></div>
-    <div class="panel__s">Faturamento total dos leads fechados em setembro frente à meta da clínica. A linha dourada marca o ponto da meta.</div>
+    <div class="panel__s">Faturamento dos leads fechados em outubro frente à meta da clínica. A linha dourada marca o ponto da meta.</div>
     <div class="metawrap">
       <div class="gauge chart anim" id="gauge"></div>
       <div class="meta-facts">
         <div style="margin-bottom:2px"><span class="meta-badge" id="metaBadge"></span></div>
-        <div class="mfact"><span class="l">Faturamento alcançado</span><span class="v g"><span class="count" id="mfAlc" data-to="301979.63" data-fmt="brl">R$ 0</span></span></div>
+        <div class="mfact"><span class="l">Faturamento de outubro</span><span class="v g"><span class="count" id="mfAlc" data-to="0" data-fmt="brl">R$ 0</span></span><span class="cmpm" id="mfCmp"></span></div>
         <div class="mfact"><span class="l">Meta mensal</span><span class="v" id="mfMeta"></span></div>
-        <div class="mfact"><span class="l">Superávit sobre a meta</span><span class="v pos"><span class="count" id="mfSup" data-to="1979.63" data-fmt="brl" data-prefix="+">+R$ 0</span></span></div>
+        <div class="mfact"><span class="l">Superávit sobre a meta</span><span class="v pos"><span class="count" id="mfSup" data-to="0" data-fmt="brl" data-prefix="+">+R$ 0</span></span></div>
       </div>
     </div>
-    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Escala do medidor vai até 120% da meta para mostrar a ultrapassagem. Valores de fechamentos registrados pelo CRC, não receita recebida.</span></div>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Escala do medidor vai até 120% da meta. Valores de fechamentos registrados pelo CRC, não receita recebida.</span></div>
   </div>
 
-  <!-- EVOLUÇÃO POR CANAL (canais com histórico) -->
+  <!-- RESUMO DO MÊS -->
+  <div class="kpis reveal" style="margin-top:clamp(16px,2.2vw,24px)" id="kpisCom"></div>
+
+  <!-- COMPARECIMENTO E FECHAMENTO -->
   <div class="panel reveal" style="margin-top:clamp(16px,2.2vw,24px)">
-    <div class="panel__h"><h3>Evolução por canal</h3><span class="rec">agosto para setembro</span></div>
-    <div class="panel__s">Canais acompanhados desde agosto, com nome e valor nas duas pontas. Instagram Orgânico em destaque.</div>
+    <div class="panel__h"><h3>Comparecimento e fechamento</h3><span class="rec">outubro</span></div>
+    <div class="panel__s">Pacientes que compareceram pela agenda do CRC e fechamentos registrados em cada origem. A etiqueta mostra a conversão.</div>
+    <div class="kpis k3" id="kpisCrc" style="margin-bottom:18px"></div>
+    <div class="monthleg"><span class="ml"><i style="background:var(--m-set)"></i>Compareceram</span><span class="ml"><i style="background:var(--m-out)"></i>Fecharam</span></div>
+    <div class="chart mbars" id="funil"></div>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span id="funilObs"></span></div>
+  </div>
+
+  <!-- EVOLUÇÃO POR CANAL -->
+  <div class="panel reveal" style="margin-top:clamp(16px,2.2vw,24px)">
+    <div class="panel__h"><h3>Evolução por canal</h3><span class="rec">setembro e outubro</span></div>
+    <div class="panel__s">Principais canais de origem, de setembro para outubro. Instagram Orgânico em destaque. Passe o cursor nos pontos para ver os valores.</div>
     <div class="slope-wrap chart anim" id="slope"></div>
-    <div class="paired" id="paired"></div>
+    <div class="paired chart mbars" id="paired"></div>
     <div class="ctrl-row"><span></span><button class="replay" data-anim="slope">Rever animação</button></div>
     <div class="slope-legend" id="slopeLegend"></div>
-    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Cinco canais com histórico em agosto. As cinco origens novas de setembro (Outros, Indicação paciente CRC, Agendamento Cristiana e Andreza, Indicação Doutor Caio) aparecem no ranking por origem abaixo.</span></div>
+    <div class="obs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>A legenda mostra a variação de setembro para outubro. Toque em um canal para ocultar ou exibir a linha. As demais origens aparecem nas comparações abaixo.</span></div>
   </div>
 
   <div class="kpis reveal" style="margin-top:clamp(16px,2.2vw,24px)" id="kpisOrg"></div>
 
-  <div class="grid2 reveal" style="margin-top:clamp(16px,2.2vw,24px)">
+  <div class="monthleg reveal" style="margin-top:clamp(20px,2.8vw,30px)"><span class="ml"><i style="background:var(--m-set)"></i>Setembro</span><span class="ml"><i style="background:var(--m-out)"></i>Outubro</span></div>
+  <div class="grid2 reveal">
     <div class="panel">
-      <div class="panel__h"><h3>Ranking por origem</h3><span class="rec">setembro</span></div>
-      <div class="panel__s">Faturamento por origem do lead, do maior para o menor, com a participação no total.</div>
-      <div class="chart hbar" id="hRank" style="margin-top:6px"></div>
+      <div class="panel__h"><h3>Faturamento por origem</h3><span class="rec">setembro x outubro</span></div>
+      <div class="panel__s">Ordenado pelo faturamento de outubro. A etiqueta mostra a variação.</div>
+      <div class="chart mbars" id="fatOrig" style="margin-top:6px"></div>
     </div>
     <div class="panel">
-      <div class="panel__h"><h3>Participação do orgânico</h3></div>
-      <div class="panel__s">Fatia do Instagram Orgânico no total de cada mês.</div>
+      <div class="panel__h"><h3>Participação do orgânico</h3><span class="rec">mês a mês</span></div>
+      <div class="panel__s">Fatia do Instagram Orgânico no faturamento de cada mês.</div>
       <div class="chart" id="partOrg" style="margin-top:14px;display:flex;flex-direction:column;gap:20px"></div>
     </div>
   </div>
 
   <div class="grid2 reveal" style="margin-top:clamp(16px,2.2vw,24px)">
     <div class="panel">
-      <div class="panel__h"><h3>Leads por origem</h3><span class="rec"><span data-bind="qtd">62</span> no total</span></div>
-      <div class="panel__s">Quantidade de leads fechados em cada origem no mês.</div>
-      <div class="chart hbar" id="qtdOrig" style="margin-top:6px"></div>
+      <div class="panel__h"><h3>Fechamentos por origem</h3><span class="rec">quantidade de leads</span></div>
+      <div class="panel__s">Leads fechados em cada origem no mês.</div>
+      <div class="chart mbars" id="qtdOrig" style="margin-top:6px"></div>
     </div>
     <div class="panel">
       <div class="panel__h"><h3>Ticket médio por origem</h3><span class="rec">R$ por lead</span></div>
-      <div class="panel__s">Faturamento da origem dividido pela quantidade de leads fechados nela.</div>
-      <div class="chart hbar" id="ticketOrig" style="margin-top:6px"></div>
+      <div class="panel__s">Faturamento da origem dividido pelos leads fechados nela.</div>
+      <div class="chart mbars" id="ticketOrig" style="margin-top:6px"></div>
     </div>
   </div>
-  <div class="obs reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Ticket médio geral de <span data-bind="ticket">R$ 4.870,64</span> no mês. A planilha de setembro traz os leads fechados por origem, sem a etapa de comparecimentos.</span></div>
+  <div class="obs reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span>Cristiana aparece como Agendamento Cristiana em setembro e Indicação Cristiana em outubro; Indicação de paciente reúne Indicação paciente CRC (setembro) e Indicação paciente (outubro). Google Site e Indicação Doutor Caio não tiveram fechamentos em outubro.</span></div>
 </section>
 
 <!-- 6. TRABALHO REALIZADO -->
 <section class="section" id="trabalho">
-  <div class="sec-h reveal"><div class="k">Trabalho realizado</div><h2>Entregas do mês</h2></div>
+  <div class="sec-h reveal"><div class="k">Trabalho realizado</div><h2>Entregas de outubro</h2><p>Atividades concluídas no mês, conforme o calendário de conteúdo da Royal.</p></div>
+  <div class="cmp-strip reveal" style="justify-content:flex-start;margin:0 0 18px">
+    <div class="cmp"><b class="count" data-to="3">0</b><span>dias de captação na clínica</span></div>
+    <div class="cmp"><b class="count" data-to="5">0</b><span>gravações de vídeo</span></div>
+    <div class="cmp"><b class="count" data-to="1">0</b><span>captação de fotos</span></div>
+  </div>
   <div class="work">
-    <div class="wcard reveal" data-st style="--d:0ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><h4>Captações audiovisuais</h4><p>Procedimentos, rotina, equipe e bastidores gravados na clínica.</p></div>
-    <div class="wcard hl reveal" data-st style="--d:60ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z"/></svg></div><h4>5 vídeos para anúncios</h4><p>Gravados com Matheus Bastos, especificamente para tráfego pago, além das outras captações.</p></div>
-    <div class="wcard reveal" data-st style="--d:120ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9"/><path d="M3 15l4-4 3 3 4-4 3 3"/><circle cx="18.5" cy="18.5" r="3.5"/></svg></div><h4>Acervo no Google Drive</h4><p>Fotos e vídeos do mês organizados e disponibilizados.</p></div>
-    <div class="wcard reveal" data-st style="--d:0ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h4>Identidade visual</h4><p>Variações e aplicações da logo, cores e tipografia organizadas.</p></div>
-    <div class="wcard reveal" data-st style="--d:60ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v12H5.2L4 17.5z"/><path d="M8 9h8M8 12h5"/></svg></div><h4>Bio e link revisados</h4><p>Texto do perfil simplificado e link de atendimento organizado.</p></div>
-    <div class="wcard reveal" data-st style="--d:120ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><h4>Revisão do acervo</h4><p>10 Reels de teste em avaliação e conteúdos problemáticos removidos, conforme informado.</p></div>
+    <div class="wcard hl reveal" data-st style="--d:0ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z"/></svg></div><div class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>08/10</div><h4>Gravação para tráfego pago</h4><p>Vídeos para anúncios com a Dra. Vanessa Porfírio.</p></div>
+    <div class="wcard reveal" data-st style="--d:60ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><div class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>08/10</div><h4>Gravações complementares</h4><p>Cenas da clínica para o banco de vídeos.</p></div>
+    <div class="wcard reveal" data-st style="--d:120ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><div class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>08/10</div><h4>Captação de fotos</h4><p>Fotos da clínica para publicações e artes.</p></div>
+    <div class="wcard reveal" data-st style="--d:0ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5.5c-1.6-1.4-4.6-2-6 .2-1.4 2.2-.4 5.4.4 7.6.7 2 1 5.7 2.4 5.7 1.6 0 1.6-4.5 3.2-4.5s1.6 4.5 3.2 4.5c1.4 0 1.7-3.7 2.4-5.7.8-2.2 1.8-5.4.4-7.6-1.4-2.2-4.4-1.6-6-.2z"/></svg></div><div class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>16/10</div><h4>Gravação de ortodontia</h4><p>Conteúdo de ortodontia com a Dra. Beatriz Lopes (Bia).</p></div>
+    <div class="wcard reveal" data-st style="--d:60ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 12h5"/></svg></div><div class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>23/10</div><h4>Depoimentos de pacientes</h4><p>Gravação dos depoimentos dos pacientes Ranieri e Wenderson.</p></div>
+    <div class="wcard reveal" data-st style="--d:120ms"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 12 0v1"/><path d="M19 8v6M22 11h-6"/></svg></div><div class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>23/10</div><h4>Apresentação do novo ortodontista</h4><p>Vídeo de apresentação do Dr. Raonei Monteiro, novo dentista de ortodontia.</p></div>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="foot__b"><img src="https://i.imgur.com/MoRvBto.png" alt="" width="38" height="38" loading="lazy" decoding="async"><div><b>Royal Odontologia</b><span>Social Media · setembro de 2026 · parcial</span></div></div>
+  <div class="foot__b"><img src="https://i.imgur.com/MoRvBto.png" alt="" width="38" height="38" loading="lazy" decoding="async"><div><b>Royal Odontologia</b><span>Social Media · outubro de 2026</span></div></div>
   <a class="foot__by" href="https://www.instagram.com/ricardo_taira" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg><span>Desenvolvido por <b>@ricardo_taira</b></span></a>
 </footer>
 
@@ -681,90 +748,101 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 </div>
 <script>
 /* ==================== DADOS ==================== */
-const META={
-  views:{label:'Visualizações',ago:512819,set:342355,
-    a:[10609,12202,20146,20808,18044,12765,12316,15773,9445,13819,19583,20324,16054,15684,16955,14530,14680,24194,22925,18798,16211,11535,14357,20668,20688,15646,15343,17235,15271,10717,25494],
-    s:[17040,7337,15476,13526,11920,14905,12915,14575,13565,11859,10471,11530,10415,15360,15671,12485,9947,8563,10145,8527,10112,15122,10270,10194,11848,8253,8183,12128,7439,2574]},
-  reach:{label:'Alcance',ago:308571,set:231057,
-    a:[6831,7778,11810,12573,10830,7629,7692,9082,5664,8316,12285,12094,10170,9447,10631,8874,8446,13845,13538,11472,9272,7265,8963,12484,12761,9492,9174,10093,9603,5873,14584],
-    s:[11335,4434,9898,9015,8201,9742,9025,9767,9003,7631,7152,8047,7156,9724,10727,8256,6832,5909,6851,6616,6879,10511,6957,7504,7624,5666,5930,8262,4607,1796]},
-  inter:{label:'Interações',ago:1115,set:1401,
-    a:[27,36,58,54,47,25,24,26,49,32,48,43,23,23,29,18,49,55,33,39,31,25,25,38,45,37,47,35,27,22,45],
-    s:[40,30,43,26,15,18,31,35,25,28,36,26,23,55,53,56,38,26,24,18,43,50,278,185,64,23,14,48,35,15]},
-  visits:{label:'Visitas ao perfil',ago:1237,set:971,
-    a:[32,24,46,46,42,27,44,81,42,27,33,49,44,42,34,17,32,51,43,47,44,23,13,47,45,38,36,74,29,20,65],
-    s:[40,34,60,31,26,45,37,35,37,41,29,29,22,34,34,40,26,20,19,8,53,43,31,36,45,30,14,37,26,9]},
-  fol:{label:'Novos seguidores',ago:295,set:217,
-    a:[10,10,12,11,14,7,9,7,6,10,10,16,7,7,12,5,6,12,10,8,14,8,5,2,15,11,11,8,11,7,14],
-    s:[12,5,9,6,7,9,11,8,8,10,4,10,6,6,9,13,3,4,3,4,12,9,8,6,6,12,6,11]}
-};
-const MSUM=[
-  {k:'views', label:'Visualizações', cov:'Ago 01 a 31 · Set 01 a 30', note:''},
-  {k:'reach', label:'Alcance (soma diária)', cov:'Ago 01 a 31 · Set 01 a 30', note:'Soma do alcance diário. Pode contar a mesma conta em dias diferentes. Não é pessoas únicas.'},
-  {k:'inter', label:'Interações', cov:'Ago 01 a 31 · Set 01 a 30', note:''},
-  {k:'visits', label:'Visitas ao perfil', cov:'Ago 01 a 31 · Set 01 a 30', note:''},
-  {k:'fol', label:'Seguidores (série)', cov:'Ago 01 a 31 (31 d) · Set 01 a 28 (28 d)', note:'Série exportada do Meta, contagem diferente do crescimento do perfil, que foi de 2.400 para 2.563.'}
+/* MÉTRICAS DA CONTA POR MÊS (Meta Business Suite). null = mês sem exportação da conta */
+const IGM=[
+  {k:'views', l:'Visualizações',     ic:'eye',   v:{set:342355,out:null}},
+  {k:'reach', l:'Alcance (soma diária)', ic:'reach', v:{set:231057,out:null}},
+  {k:'inter', l:'Interações',        ic:'heart', v:{set:1401,out:null}},
+  {k:'visits',l:'Visitas ao perfil', ic:'user',  v:{set:971,out:null}},
+  {k:'fol',   l:'Seguidores',        ic:'grow',  v:{set:2563,out:2846}}
 ];
-const GROWTH={de:2400, para:2563, diff:163, pct:6.8, seguindoAntes:290, seguindoDepois:274, postsAntes:42, postsDepois:39, reels:10};
+const WPP_MES={set:81,out:120};
+/* seguidores: início do trabalho 2.400, setembro 2.563, outubro 2.846 */
+const GROWTH={de:2400, set:2563, para:2846, seguindoAntes:290, seguindoDepois:274, postsAntes:42, postsDepois:39};
 const BIO={
   antes:'🦷 Odontologia & humanização\n✨️ Reabilitação oral | prótese | implante\n📍 Planaltina DF | Consultas presenciais\n📲 Agende sua avaliação abaixo👇',
   atual:'Odontologia humanizada\nReabilitação oral | Próteses | Implantes\nPlanaltina, DF\nAgende sua avaliação👇',
   linkAntes:'linktr.ee/royal.exemplo', linkAtual:'wa.link/royal-odontologia'
 };
+/* PÚBLICO SEGUIDOR: setembro (Meta) x outubro (Edits, 29/09 a 29/10). null = faixa não informada no mês */
 const PUB={
-  base:2563,
-  genero:[{k:'Mulheres',v:77.4,c:'--c-fem'},{k:'Homens',v:22.6,c:'--c-mas'}],
-  idade:[{faixa:'18-24',m:2.9,h:0.8},{faixa:'25-34',m:15.1,h:6.0},{faixa:'35-44',m:22.1,h:6.8},{faixa:'45-54',m:25.3,h:5.6},{faixa:'55-64',m:9.8,h:2.7},{faixa:'65+',m:2.2,h:0.7}],
-  cidades:[
-    {k:'Rajadinha - DF',v:66.5},{k:'Sobradinho - DF',v:10.3},{k:'Taguatinga - DF',v:3.4},{k:'Planaltina - GO',v:2.4},{k:'Brasília - DF',v:2.3},{k:'Formosa - GO',v:1.8},{k:'Guará - DF',v:1.5},{k:'Núcleo Bandeirante - DF',v:0.9},{k:'Paranoá - DF',v:0.7},{k:'São Sebastião - DF',v:0.7},{k:'Outras cidades',v:9.5}
-  ]
+  base:{set:2563,out:2846},
+  genero:[{k:'Mulheres',c:'--c-fem',set:77.4,out:76.9},{k:'Homens',c:'--c-mas',set:22.6,out:23.1}],
+  idade:[{k:'13-17',set:null,out:0.2},{k:'18-24',set:3.7,out:3.9},{k:'25-34',set:21.1,out:21.4},{k:'35-44',set:28.9,out:27.9},{k:'45-54',set:30.9,out:29.9},{k:'55-64',set:12.5,out:13.3},{k:'65+',set:2.9,out:3.4}],
+  cidades:[{k:'Rajadinha - DF',set:66.5,out:67.7},{k:'Sobradinho - DF',set:10.3,out:11.6},{k:'Taguatinga - DF',set:3.4,out:3.3},{k:'Brasília - DF',set:2.3,out:3.0},{k:'Planaltina',set:2.4,out:2.6}]
 };
+/* REELS DE OUTUBRO (Edits, 29/09 a 29/10): rótulos e valores como exportados */
+const REELS=[
+  {k:'Visualizações de reels',txt:'18 mil',ic:'eye'},{k:'Visualizadores',txt:'85 mil',ic:'grow'},
+  {k:'Curtidas',txt:'1,2 mil',ic:'heart'},{k:'Comentários',v:43,ic:'chat'},
+  {k:'Reposts',v:28,ic:'up'},{k:'Compartilhamentos',v:190,ic:'share'},
+  {k:'Salvamentos',v:170,ic:'save'},{k:'Reels publicados',v:8,ic:'reel'}
+];
 /* LINK (01 a 30/09) */
+/* LINK DO WHATSAPP: setembro (01 a 30/09) x outubro (01 a 30/10) */
 const WPP={
-  total:81,
-  dias:Array.from({length:30},(_,i)=>String(i+1)),
-  cliq:[0,0,0,0,0,0,0,0,7,3,2,0,2,6,3,6,4,0,1,1,12,7,5,2,2,1,5,3,7,2],
-  disp:[{k:'Celular',v:78},{k:'Computador',v:4}],
-  so:[{k:'iOS',v:52},{k:'Android',v:27},{k:'Windows',v:3}],
-  cidades:[{k:'Brasília - DF',v:62},{k:'Itumbiara - GO',v:5},{k:'São Paulo - SP',v:5},{k:'Goiânia - GO',v:2},{k:'Boardman - EUA',v:2,ext:true},{k:'Alto Garças - MT',v:1},{k:'Lucas do Rio Verde - MT',v:1},{k:'Orizona - GO',v:1},{k:'Piracanjuba - GO',v:1},{k:'Buritis - UF não informada',v:1},{k:'Planaltina - UF não informada',v:1}],
-  cidBase:82,
-  paises:[{k:'Brasil',v:80},{k:'Estados Unidos',v:2,ext:true}]
+  set:{total:81, pico:{v:12,d:'21/09'}, base:82},
+  out:{total:120, pico:{v:18,d:'20/10'}, base:120},
+  disp:[{k:'Celular',set:78,out:118},{k:'Computador',set:4,out:2}],
+  so:[{k:'iOS',set:52,out:61},{k:'Android',set:27,out:57},{k:'Windows',set:3,out:2}],
+  paises:[{k:'Brasil',set:80,out:120},{k:'Estados Unidos',set:2,out:0}],
+  fontes:[{k:'Instagram',v:99},{k:'Direto',v:20},{k:'Facebook',v:1}],
+  /* outubro: cidades como exportadas (sem UF); Plano Piloto aparece separado de Brasília */
+  cidades:[{k:'Brasília',v:72},{k:'Planaltina',v:13},{k:'São Paulo',v:12},{k:'Plano Piloto',v:5},{k:'Formosa',v:3},{k:'Palmas',v:3},{k:'Cristalina',v:2},{k:'Canápolis',v:1},{k:'Cuiabá',v:1},{k:'Gameleira de Goiás',v:1},{k:'Goiânia',v:1},{k:'Manaus',v:1},{k:'Ouvidor',v:1},{k:'Paulista',v:1},{k:'Santo Antônio do Leverger',v:1},{k:'Unaí',v:1},{k:'Águas Lindas de Goiás',v:1}],
+  cidSet:{df:62}
 };
-/* COMERCIAL: agosto preservado (XLSX) + setembro completo (PDF Verônica) */
-/* Setembro (Levantamento de Leads FINAL, consolidado por Verônica): 62 leads em 10 origens. Meta mensal R$ 300 mil. */
+/* ==================== COMERCIAL ==================== */
+/* Setembro: Levantamento de Leads FINAL. Outubro: Planilha Outubro (conferência R$ 317.852,02) + comparecimentos do CRC. */
+const MES={set:{l:'Setembro',s:'Set',c:'--m-set'},out:{l:'Outubro',s:'Out',c:'--m-out'}};
 const META_MES=300000;
 const ORIGENS=[
-  {k:'IMPUS',                  q:14, set:83849.96, c:'--o-impus'},
-  {k:'Instagram Orgânico',     q:12, set:64483.81, c:'--o-org', hl:true},
-  {k:'Raphael Royal',          q:11, set:40586.74, c:'--o-raphael'},
-  {k:'Google Site',            q:2,  set:27952.10, c:'--o-google'},
-  {k:'Outros ou só subiu',     q:8,  set:24059.70, c:'--o-outros'},
-  {k:'Indicação paciente CRC', q:2,  set:21855.00, c:'--o-crc'},
-  {k:'Captare',                q:5,  set:19364.72, c:'--o-captare'},
-  {k:'Agendamento Cristiana',  q:5,  set:17482.60, c:'--o-cristiana'},
-  {k:'Agendamento Andreza',    q:2,  set:2000.00,  c:'--o-andreza'},
-  {k:'Indicação Doutor Caio',  q:1,  set:345.00,   c:'--o-caio'}
+  {k:'IMPUS',                  c:'--o-impus',     set:{q:14,v:83849.96}, out:{q:16,v:101837.07}},
+  {k:'Instagram Orgânico',     c:'--o-org',       set:{q:12,v:64483.81}, out:{q:9, v:57666.50}, hl:true},
+  {k:'Raphael Royal',          c:'--o-raphael',   set:{q:11,v:40586.74}, out:{q:10,v:55136.42}},
+  {k:'Outros ou só subiu',     c:'--o-outros',    set:{q:8, v:24059.70}, out:{q:10,v:41744.62}},
+  {k:'Captare',                c:'--o-captare',   set:{q:5, v:19364.72}, out:{q:4, v:23475.70}},
+  {k:'Agendamento Andreza',    c:'--o-andreza',   set:{q:2, v:2000.00},  out:{q:3, v:16800.00}},
+  {k:'Cristiana',              c:'--o-cristiana', set:{q:5, v:17482.60}, out:{q:9, v:16263.31}},
+  {k:'Indicação de paciente',  c:'--o-crc',       set:{q:2, v:21855.00}, out:{q:1, v:4928.40}},
+  {k:'Google Site',            c:'--o-google',    set:{q:2, v:27952.10}, out:{q:0, v:0}},
+  {k:'Indicação Doutor Caio',  c:'--o-caio',      set:{q:1, v:345.00},   out:{q:0, v:0}}
 ];
-const TOTAL_SET=ORIGENS.reduce((a,o)=>a+o.set,0);   /* 301.979,63 */
-const QTD_SET=ORIGENS.reduce((a,o)=>a+o.q,0);       /* 62 */
-const TICKET=TOTAL_SET/QTD_SET;
-const PCT_META=TOTAL_SET/META_MES*100;              /* 100,66% */
-const SUPERAVIT=TOTAL_SET-META_MES;                 /* +1.979,63 */
-/* Canais com histórico de agosto (XLSX preservado), setembro atualizado pela planilha. Para a comparação Ago x Set. */
+const sumBy=(m,f)=>ORIGENS.reduce((a,o)=>a+o[m][f],0);
+const TOT={set:sumBy('set','v'), out:sumBy('out','v')};      /* 301.979,63 · 317.852,02 */
+const QTD={set:sumBy('set','q'), out:sumBy('out','q')};      /* 62 · 62 */
+const TICKET={set:TOT.set/QTD.set, out:TOT.out/QTD.out};
+const PCT_META=TOT.out/META_MES*100, PCT_META_SET=TOT.set/META_MES*100;   /* 105,95% · 100,66% */
+const SUPERAVIT=TOT.out-META_MES;
+/* principais canais de origem, setembro x outubro */
 const CANAIS=[
-  {name:'IMPUS',             key:'impus',   ago:68111.81, set:83849.96, color:'--o-impus'},
-  {name:'Raphael Royal',     key:'raphael', ago:60172.26, set:40586.74, color:'--o-raphael'},
-  {name:'Captare',           key:'captare', ago:29458.90, set:19364.72, color:'--o-captare'},
-  {name:'Instagram Orgânico',key:'org',     ago:19442.50, set:64483.81, color:'--o-org', hl:true},
-  {name:'Google Site',       key:'google',  ago:5732.25,  set:27952.10, color:'--o-google'}
-];
-const TOTA=CANAIS.reduce((a,c)=>a+c.ago,0);          /* agosto, 5 canais: 182.917,72 */
+  {name:'IMPUS',             key:'impus',   color:'--o-impus'},
+  {name:'Raphael Royal',     key:'raphael', color:'--o-raphael'},
+  {name:'Captare',           key:'captare', color:'--o-captare'},
+  {name:'Instagram Orgânico',key:'org',     color:'--o-org', hl:true},
+  {name:'Google Site',       key:'google',  color:'--o-google'}
+].map(c=>{const o=ORIGENS.find(x=>x.k===c.name);return Object.assign(c,{set:o.set.v,out:o.out.v});});
+const SLOPE_M=['set','out'];
 const ORG=CANAIS.find(c=>c.hl);
-const PART_A=ORG.ago/TOTA*100;                       /* 10,63% */
-const PART_S=ORG.set/TOTAL_SET*100;                  /* 21,35% do total de setembro (10 origens) */
-const rankPos=(arr,key,val)=>[...arr].sort((a,b)=>(b[key]||0)-(a[key]||0)).findIndex(c=>c[key]===val)+1;
-const ORG_POS_A=rankPos(CANAIS,'ago',ORG.ago);       /* 4º em agosto */
-const ORG_POS_S=rankPos(ORIGENS,'set',ORG.set);      /* 2º em setembro (10 origens) */
+const PART={set:ORG.set/TOT.set*100, out:ORG.out/TOT.out*100};
+const rankOf=(m,k)=>[...ORIGENS].sort((a,b)=>b[m].v-a[m].v).findIndex(o=>o.k===k)+1;
+const ORG_POS={set:rankOf('set',ORG.name), out:rankOf('out',ORG.name)};
+/* CRC, outubro: comparecimentos pela agenda do CRC x fechamentos da mesma origem */
+const CRC={
+  total:109, fds:19,
+  rows:[
+    {k:'IMPUS',c:'--o-impus',comp:40,fech:16},
+    {k:'Raphael Royal',c:'--o-raphael',comp:34,fech:10},
+    {k:'Instagram Orgânico',c:'--o-org',comp:18,fech:9,hl:true},
+    {k:'Captare',c:'--o-captare',comp:6,fech:4},
+    {k:'Indicação de paciente',c:'--o-crc',comp:6,fech:1},
+    {k:'Google Site',c:'--o-google',comp:5,fech:0}
+  ],
+  outros:1
+};
+CRC.comp=CRC.rows.reduce((a,r)=>a+r.comp,0); CRC.fech=CRC.rows.reduce((a,r)=>a+r.fech,0);
+/* outubro: follow-up e leads que entraram em meses anteriores (coluna Follow e Data de entrada) */
+const FOLLOW={q:20, v:140738.44};
+const ANTERIORES={q:13, v:111455.94};
 
 /* ==================== UTIL ==================== */
 const sysReduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -799,7 +877,7 @@ const MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 const themeBtn=document.getElementById('themeBtn');
 function currentTheme(){return document.documentElement.getAttribute('data-theme')||'dark';}
 function paintThemeBtn(){const t=currentTheme();themeBtn.querySelector('.ic').innerHTML=(t==='dark'?SUN:MOON);themeBtn.querySelector('.lbl').textContent=(t==='dark'?'Tema claro':'Tema escuro');themeBtn.setAttribute('aria-label',t==='dark'?'Mudar para tema claro':'Mudar para tema escuro');}
-function setTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('royal-theme',t);}catch(e){}paintThemeBtn();renderAllCharts();if(typeof renderLegIG==='function')renderLegIG();if(typeof renderSlopeLegend==='function')renderSlopeLegend();afterThemeRender();}
+function setTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('royal-theme',t);}catch(e){}paintThemeBtn();renderAllCharts();if(typeof renderSlopeLegend==='function')renderSlopeLegend();afterThemeRender();}
 themeBtn.addEventListener('click',()=>setTheme(currentTheme()==='dark'?'light':'dark'));
 paintThemeBtn();
 /* ==================== SISTEMA DE ANIMAÇÃO ==================== */
@@ -840,7 +918,7 @@ function chartFinal(el){
   el.querySelectorAll(DOT_SEL).forEach(d=>{d.style.transition='none';d.style.opacity='1';});
   el.querySelectorAll('.count').forEach(c=>{c.dataset.done=1;c.textContent=fmtCount(+c.dataset.to,c);});
 }
-const ANIM_CONTAINERS='.chart,.kpis,.msum,.meta-facts,.paired,.cmp-strip';
+const ANIM_CONTAINERS='.chart,.kpis,.meta-facts,.paired,.cmp-strip';
 const seen=new WeakSet();
 const chartIO=new IntersectionObserver((es)=>{es.forEach(en=>{if(en.isIntersecting){const el=en.target;seen.add(el);chartPlay(el);chartIO.unobserve(el);}});},{threshold:.2});
 function setupAnim(){document.querySelectorAll(ANIM_CONTAINERS).forEach(el=>{chartInit(el);chartIO.observe(el);});}
@@ -851,25 +929,6 @@ const revealIO=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersectin
 document.addEventListener('click',e=>{const btn=e.target.closest('.replay');if(!btn)return;const el=document.getElementById(btn.dataset.anim);if(el){seen.add(el);chartPlay(el);}});
 
 /* ==================== MOTOR DE GRÁFICOS ==================== */
-function multiLine(elId,series,opts={}){
-  const el=document.getElementById(elId); if(!el)return;
-  const W=680,H=opts.h||240,pL=40,pR=14,pT=16,pB=36,iw=W-pL-pR,ih=H-pT-pB;
-  const allY=series.flatMap(s=>s.data.map(p=>p.y));
-  const maxX=opts.maxX||Math.max(...series.flatMap(s=>s.data.map(p=>p.x)));
-  const top=(Math.max(...allY,1))*1.12, gl=4;
-  const X=x=>pL+(iw*(x-1)/(maxX-1)), Y=v=>pT+ih-(v/top)*ih;
-  const grid=cssv('--grid'),axis=cssv('--axis');
-  let g='';for(let i=0;i<=gl;i++){const val=top*i/gl,y=pT+ih-(val/top)*ih;g+=`<line x1="${pL}" y1="${y.toFixed(1)}" x2="${W-pR}" y2="${y.toFixed(1)}" stroke="${grid}" stroke-width="1"/><text x="${pL-6}" y="${(y+3).toFixed(1)}" text-anchor="end" fill="${axis}" font-size="10.5" font-weight="600">${opts.yfmt?opts.yfmt(val):nf0(val)}</text>`;}
-  let xl='';for(let d=1;d<=maxX;d++){if(d%4===0||d===1||d===maxX)xl+=`<text x="${X(d).toFixed(1)}" y="${H-pB+17}" text-anchor="middle" fill="${axis}" font-size="10">${d}</text>`;}
-  let hl='';if(opts.hlines)opts.hlines.forEach(h=>{const y=Y(h.y),col=cssv(h.color)||h.color;hl+=`<line x1="${pL}" y1="${y.toFixed(1)}" x2="${W-pR}" y2="${y.toFixed(1)}" stroke="${col}" stroke-width="1.4" stroke-dasharray="5 4" opacity=".75"/>`;});
-  let paths='',dots='';
-  series.forEach(s=>{const col=cssv(s.color)||s.color;let d='';s.data.forEach((p,i)=>{d+=(i?'L':'M')+X(p.x).toFixed(1)+' '+Y(p.y).toFixed(1)+' ';});
-    paths+=`<path class="line-path" d="${d}" fill="none" stroke="${col}" stroke-width="${s.w||2.3}" stroke-linecap="round" stroke-linejoin="round" opacity="${s.op||1}"/>`;
-    s.data.forEach(p=>{const t=`<b>${s.name} · dia ${p.x}</b><span>${opts.tip?opts.tip(p.y):nf0(p.y)}</span>`;dots+=`<circle class="dot" cx="${X(p.x).toFixed(1)}" cy="${Y(p.y).toFixed(1)}" r="${p.y>0?3:2}" fill="${col}" stroke="${cssv('--surface')}" stroke-width="1.5" tabindex="0" data-tip="${encodeURIComponent(t)}"/>`;});
-  });
-  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de linhas">${g}${hl}${xl}${paths}${dots}</svg>`;
-  bindTips(el);
-}
 function hbar(elId,items,opts={}){
   const el=document.getElementById(elId); if(!el)return;
   const max=opts.max||Math.max(...items.map(i=>i.v),1);
@@ -883,95 +942,127 @@ function hbar(elId,items,opts={}){
   }).join('');
   bindTips(el);
 }
-function donut(elId,segs){
+/* ==================== LINHA MENSAL ==================== */
+/* series: [{name, c, vals:{set,out}}]; meses no eixo X; null vira "sem dado" */
+function lineMes(elId,series,o={}){
   const el=document.getElementById(elId); if(!el)return;
-  const size=150,cx=75,cy=75,r=54,sw=22,C=2*Math.PI*r,total=segs.reduce((a,s)=>a+s.v,0);
-  let circ='',cum=0;
-  segs.forEach(s=>{const frac=s.v/total,dash=frac*C,rot=cum*360-90,col=cssv(s.c)||s.c;
-    const t=`<b>${s.k}</b><span>${pct(s.v,1)} dos seguidores</span>`;
-    circ+=`<circle class="donut-seg" cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${col}" stroke-width="${sw}" data-dl="${dash.toFixed(1)}" stroke-dasharray="${dash.toFixed(1)} ${(C-dash).toFixed(1)}" stroke-dashoffset="0" transform="rotate(${rot} ${cx} ${cy})" tabindex="0" data-tip="${encodeURIComponent(t)}"/>`;cum+=frac;});
-  let leg=segs.map(s=>`<div class="r"><i style="background:${cssv(s.c)}"></i>${s.k}<b>${pct(s.v,1)}</b></div>`).join('');
-  el.innerHTML=`<svg viewBox="0 0 ${size} ${size}"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--track)" stroke-width="${sw}"/>${circ}<text x="${cx}" y="${cy-3}" text-anchor="middle" font-size="19" font-weight="700" fill="${cssv('--text')}" font-family="Manrope">2.563</text><text x="${cx}" y="${cy+13}" text-anchor="middle" font-size="9" fill="${cssv('--text-faint')}" font-weight="700">SEGUIDORES</text></svg><div class="donut-leg">${leg}</div>`;
+  const M=o.months||['set','out'], n=M.length, fmt=o.fmt||nf0, ax=o.axis||fmt;
+  const ends=!!o.endLabels;
+  /* largura do desenho = largura real do painel: texto sempre no mesmo tamanho em qualquer tela */
+  const W=Math.max(300,Math.round(el.clientWidth||o.w||560)),H=o.h||250,pL=o.pL||58,pR=ends?132:24,pT=30,pB=34,iw=W-pL-pR,ih=H-pT-pB;
+  const pad=n>1?Math.min(46,iw*0.12):iw/2;
+  if(W<420&&ends)o.h=o.h;
+  const X=i=>n>1?pL+pad+(iw-2*pad)*i/(n-1):pL+iw/2;
+  const vals=series.flatMap(sr=>M.map(m=>sr.vals[m]).filter(v=>v!=null));
+  (o.refs||[]).forEach(r=>vals.push(r.y));
+  let lo=Math.min(...vals),hi=Math.max(...vals);
+  if(o.zero){lo=0;hi=hi*1.15||1;}else{const rg=(hi-lo)||Math.abs(hi)*0.2||1;lo=Math.max(0,lo-rg*0.45);hi=hi+rg*0.3;}
+  const Y=v=>pT+ih-((v-lo)/(hi-lo))*ih;
+  const grid=cssv('--grid'),axc=cssv('--axis'),dim=cssv('--text-dim'),faint=cssv('--text-faint'),surf=cssv('--surface');
+  let g='';
+  for(let i=0;i<=4;i++){const val=lo+(hi-lo)*i/4,y=Y(val);g+=`<line x1="${pL}" y1="${y.toFixed(1)}" x2="${W-pR}" y2="${y.toFixed(1)}" stroke="${grid}" stroke-width="1"/><text x="${pL-8}" y="${(y+3.5).toFixed(1)}" text-anchor="end" fill="${axc}" font-size="10.5" font-weight="600">${ax(val)}</text>`;}
+  M.forEach((m,i)=>{g+=`<text x="${X(i).toFixed(1)}" y="${H-pB+20}" text-anchor="middle" fill="${dim}" font-size="12" font-weight="700">${MES[m].l}</text>`;
+    if(series.every(sr=>sr.vals[m]==null))g+=`<line x1="${X(i).toFixed(1)}" y1="${pT}" x2="${X(i).toFixed(1)}" y2="${pT+ih}" stroke="${grid}" stroke-dasharray="3 4"/><text x="${X(i).toFixed(1)}" y="${(pT+ih/2).toFixed(1)}" text-anchor="middle" fill="${faint}" font-size="11" font-weight="700">sem dado</text>`;});
+  let refs='';
+  (o.refs||[]).forEach(r=>{const y=Y(r.y),col=cssv(r.c||'--gold');refs+=`<line x1="${pL}" y1="${y.toFixed(1)}" x2="${W-pR}" y2="${y.toFixed(1)}" stroke="${col}" stroke-width="1.8" stroke-dasharray="6 5"/><text x="${W-pR}" y="${(y-7).toFixed(1)}" text-anchor="end" fill="${col}" font-size="11" font-weight="800">${r.label}</text>`;});
+  let paths='',dots='',labs='';
+  const endPos=[];
+  series.forEach((sr,si)=>{const col=cssv(sr.c)||sr.c;
+    let d='',seg=false;
+    M.forEach((m,i)=>{const v=sr.vals[m];if(v==null){seg=false;return;}d+=(seg?'L ':'M ')+X(i).toFixed(1)+' '+Y(v).toFixed(1)+' ';seg=true;});
+    if(d)paths+=`<path class="line-path" d="${d}" fill="none" stroke="${col}" stroke-width="${sr.w||(series.length>2?2.2:3)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    M.forEach((m,i)=>{const v=sr.vals[m];if(v==null)return;
+      const t=`<b>${MES[m].l}${series.length>1?' · '+sr.name:''}</b><span>${fmt(v)}</span>`;
+      dots+=`<circle class="dot" cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="${series.length>2?3.6:5}" fill="${col}" stroke="${surf}" stroke-width="2" tabindex="0" data-tip="${encodeURIComponent(t)}"/>`;
+      if(!ends)labs+=`<text class="dot" x="${X(i).toFixed(1)}" y="${(Y(v)-12).toFixed(1)}" text-anchor="middle" fill="${col}" font-size="12.5" font-weight="800">${fmt(v)}</text>`;});
+    if(ends){const last=[...M].reverse().find(m=>sr.vals[m]!=null);if(last)endPos.push({y:Y(sr.vals[last]),x:X(M.indexOf(last)),col,txt:sr.name+' · '+fmt(sr.vals[last])});}
+  });
+  if(ends){endPos.sort((a,b)=>a.y-b.y);for(let i=1;i<endPos.length;i++)if(endPos[i].y-endPos[i-1].y<15)endPos[i].y=endPos[i-1].y+15;
+    endPos.forEach(e=>{labs+=`<text class="dot" x="${(e.x+12).toFixed(1)}" y="${(e.y+4).toFixed(1)}" fill="${e.col}" font-size="11" font-weight="800">${e.txt}</text>`;});}
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.aria||'Gráfico de linha mensal'}">${g}${refs}${paths}${dots}${labs}</svg>`;
   bindTips(el);
 }
-function ageBars(elId,rows){
+/* pizza: mesmo mecanismo do donut (traço com largura igual ao raio), animada pela mesma rotina */
+function pieSVG(segs,size,label){
+  const R=size/2-2,r=R/2,sw=R,cx=size/2,cy=size/2,C=2*Math.PI*r,total=segs.reduce((a,s)=>a+(s.v||0),0);
+  let out='',cum=0;
+  segs.forEach(sg=>{if(!sg.v)return;const frac=sg.v/total,dash=frac*C,rot=cum*360-90,col=cssv(sg.c)||sg.c;
+    const t=`<b>${label} · ${sg.k}</b><span>${pct(sg.v,1)} dos seguidores</span>`;
+    out+=`<circle class="donut-seg" cx="${cx}" cy="${cy}" r="${r.toFixed(2)}" fill="none" stroke="${col}" stroke-width="${sw.toFixed(2)}" data-dl="${dash.toFixed(2)}" stroke-dasharray="${dash.toFixed(2)} ${(C-dash).toFixed(2)}" stroke-dashoffset="0" transform="rotate(${rot.toFixed(2)} ${cx} ${cy})" tabindex="0" data-tip="${encodeURIComponent(t)}"/>`;cum+=frac;});
+  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" style="max-width:100%"><circle cx="${cx}" cy="${cy}" r="${R}" fill="var(--track)"/>${out}<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${cssv('--surface')}" stroke-width="1.5"/></svg>`;
+}
+function pies(elId,rows,sizes){
   const el=document.getElementById(elId); if(!el)return;
-  const max=Math.max(...rows.map(r=>r.m+r.h));
-  el.innerHTML=`<div class="agebar">`+rows.map(r=>{
-    const tot=r.m+r.h, wTot=tot/max*100, wm=r.m/tot*100, wh=r.h/tot*100;
-    const tm=`<b>${r.faixa} · Mulheres</b><span>${pct(r.m,1)} dos seguidores</span>`,th=`<b>${r.faixa} · Homens</b><span>${pct(r.h,1)} dos seguidores</span>`;
-    return `<div class="row"><div class="lbl">${r.faixa}</div><div class="stack" style="width:${wTot.toFixed(1)}%">
-      <div class="seg" style="--w:${wm.toFixed(1)}%;background:var(--c-fem)" tabindex="0" data-tip="${encodeURIComponent(tm)}">${r.m>=4?pct(r.m,1):''}</div>
-      <div class="seg" style="--w:${wh.toFixed(1)}%;background:var(--c-mas)" tabindex="0" data-tip="${encodeURIComponent(th)}">${r.h>=4?pct(r.h,1):''}</div>
-    </div></div>`;
-  }).join('')+`</div>`;
+  const narrow=(el.clientWidth||600)<440;
+  const [big,small]=narrow?[150,96]:(sizes||[180,112]);
+  const leg=`<div class="pie-leg"><div class="hd"><span></span><span>Faixa</span><span>Out</span><span>Set</span></div>`+rows.map(r=>`<div class="r"><i style="background:var(${r.c})"></i><span>${r.k}</span><b>${pct(r.out,1)}</b><small>${r.set==null?'n/d':pct(r.set,1)}</small></div>`).join('')+`</div>`;
+  el.innerHTML=`<div class="pie-col main">${pieSVG(rows.map(r=>({k:r.k,v:r.out,c:r.c})),big,'Outubro')}<span class="pm">Outubro</span></div>
+    <div class="pie-col prev">${pieSVG(rows.map(r=>({k:r.k,v:r.set,c:r.c})),small,'Setembro')}<span class="pm">Setembro</span></div>${leg}`;
   bindTips(el);
 }
+/* ==================== BARRAS POR MÊS ==================== */
+/* rows: [{k, c, hl, v:{set:..,out:..}}]; séries padrão: os meses informados em o.months */
+function chipVar(a,b,mode){
+  if(a==null||b==null)return '';
+  if(mode==='pp'){const d=b-a,up=d>=0,cls=Math.abs(d)<0.05?'flat':(up?'up':'down');return `<span class="delta ${cls}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="${up?'M5 12l7-7 7 7':'M5 12l7 7 7-7'}"/></svg>${(Math.abs(d)).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})} p.p.</span>`;}
+  if(a===0&&b===0)return '';
+  if(a===0)return '<span class="mb-tag gold">novo</span>';
+  if(b===0)return '<span class="mb-tag">sem fechamento</span>';
+  return deltaChip(vpct(a,b));
+}
+function mbars(elId,rows,o={}){
+  const el=document.getElementById(elId); if(!el)return;
+  const series=o.series||(o.months||['set','out']).map(m=>({k:m,s:MES[m].s,l:MES[m].l,c:MES[m].c}));
+  const fmt=o.fmt||nf0;
+  const max=o.max||Math.max(...rows.flatMap(r=>series.map(sr=>r.v[sr.k]||0)),1);
+  el.innerHTML=rows.map(r=>{
+    const a=r.v[series[0].k], b=r.v[series[series.length-1].k];
+    const chip=o.chip?o.chip(r):chipVar(a,b,o.mode);
+    const bars=series.map(sr=>{const v=r.v[sr.k];const na=(v==null);
+      const t=`<b>${sr.l} · ${r.k}</b><span>${na?'não informado':fmt(v)}</span>`;
+      return `<div class="mb-r"><span class="mn">${sr.s}</span><div class="tk"><div class="fl" style="--w:${na?0:(v/max*100).toFixed(1)}%;background:var(${sr.c})" tabindex="0" data-tip="${encodeURIComponent(t)}"></div></div><span class="vv${na?' na':''}">${na?'n/d':fmt(v)}</span></div>`;}).join('');
+    return `<div class="mb${r.hl?' hl':''}"><div class="mb-h"><i style="background:var(${r.c||'--brand'})"></i><span class="nm">${r.k}${r.hl?' ★':''}</span>${chip}</div>${bars}</div>`;
+  }).join('');
+  bindTips(el);
+}
+/* paleta categórica: uma cor distinta por item */
+const CAT=['--o-impus','--o-org','--o-raphael','--o-google','--o-crc','--o-captare','--o-cristiana','--o-andreza','--o-caio','--o-outros'];
 /* ==================== SLOPE ==================== */
 const hiddenCh=new Set();
 function renderSlope(){
   const el=document.getElementById('slope'); if(!el)return;
-  const ch=CANAIS.filter(c=>!hiddenCh.has(c.key));
+  const ch=CANAIS.filter(c=>!hiddenCh.has(c.key)), M=SLOPE_M, n=M.length;
   const W=820,H=400,pL=150,pR=150,pT=30,pB=42,iw=W-pL-pR,ih=H-pT-pB;
-  const xA=pL,xS=pL+iw;
-  const maxV=Math.max(...CANAIS.map(c=>Math.max(c.ago,c.set))),top=maxV*1.06;
-  const Y=v=>pT+ih-(v/top)*ih,grid=cssv('--grid');
-  let g='';for(let i=0;i<=4;i++){const y=pT+ih-(i/4)*ih;g+=`<line x1="${pL}" y1="${y.toFixed(1)}" x2="${xS}" y2="${y.toFixed(1)}" stroke="${grid}" stroke-width="1"/>`;}
-  const cols=`<text x="${xA}" y="${H-pB+26}" text-anchor="middle" fill="${cssv('--text-dim')}" font-size="12.5" font-weight="700">Agosto</text><text x="${xS}" y="${H-pB+26}" text-anchor="middle" fill="${cssv('--text-dim')}" font-size="12.5" font-weight="700">Setembro</text>`;
+  const X=i=>pL+iw*i/(n-1), xL=X(0), xR=X(n-1);
+  const maxV=Math.max(...CANAIS.flatMap(c=>M.map(m=>c[m]))),top=maxV*1.06;
+  const Y=v=>pT+ih-(v/top)*ih,grid=cssv('--grid'),dim=cssv('--text-dim');
+  let g='';for(let i=0;i<=4;i++){const y=pT+ih-(i/4)*ih;g+=`<line x1="${xL}" y1="${y.toFixed(1)}" x2="${xR}" y2="${y.toFixed(1)}" stroke="${grid}" stroke-width="1"/>`;}
+  M.forEach((m,i)=>{g+=`<line x1="${X(i)}" y1="${pT}" x2="${X(i)}" y2="${pT+ih}" stroke="${grid}" stroke-width="1" stroke-dasharray="3 4"/><text x="${X(i)}" y="${H-pB+26}" text-anchor="middle" fill="${dim}" font-size="12.5" font-weight="700">${MES[m].l}</text>`;});
   const MIN=34;
   function declutter(vals){const arr=vals.map(o=>({...o,y:Y(o.v)})).sort((a,b)=>a.y-b.y);for(let i=1;i<arr.length;i++)if(arr[i].y-arr[i-1].y<MIN)arr[i].y=arr[i-1].y+MIN;const bottom=pT+ih+14;for(let i=arr.length-1;i>0;i--)if(arr[i].y>bottom)arr[i].y=arr[i-1].y;const m={};arr.forEach(o=>m[o.i]=o.y);return m;}
-  const rL=declutter(ch.map(c=>({v:c.ago,i:CANAIS.indexOf(c)}))), rR=declutter(ch.map(c=>({v:c.set,i:CANAIS.indexOf(c)})));
+  const rL=declutter(ch.map(c=>({v:c[M[0]],i:CANAIS.indexOf(c)}))), rR=declutter(ch.map(c=>({v:c[M[n-1]],i:CANAIS.indexOf(c)})));
+  const surf=cssv('--surface');
   let lines='';
-  ch.forEach(c=>{const ci=CANAIS.indexOf(c),col=cssv(c.color),yA=Y(c.ago),yS=Y(c.set);
-    const sw=c.hl?4:2.1,fw=c.hl?800:700,fs=c.hl?11:10;
-    const tA=`<b>Agosto · ${c.name}</b><span>${brl(c.ago)}</span>`,tS=`<b>Setembro · ${c.name}</b><span>${brl(c.set)}</span>`;
-    const lyL=rL[ci],lyR=rR[ci];
+  ch.forEach(c=>{const ci=CANAIS.indexOf(c),col=cssv(c.color);
+    const sw=c.hl?4:2.1,fw=c.hl?800:700,fs=c.hl?11:10,r=c.hl?5.5:4;
+    const d=M.map((m,i)=>(i?'L ':'M ')+X(i)+' '+Y(c[m]).toFixed(1)).join(' ');
+    const dots=M.map((m,i)=>{const t=`<b>${MES[m].l} · ${c.name}</b><span>${brl(c[m])}</span>`;return `<circle class="slope-dot" cx="${X(i)}" cy="${Y(c[m]).toFixed(1)}" r="${r}" fill="${col}" stroke="${surf}" stroke-width="2" tabindex="0" data-tip="${encodeURIComponent(t)}"/>`;}).join('');
+    const lyL=rL[ci],lyR=rR[ci],v0=c[M[0]],vN=c[M[n-1]];
     lines+=`<g>
-      <path class="slope-line" d="M ${xA} ${yA.toFixed(1)} L ${xS} ${yS.toFixed(1)}" stroke="${col}" stroke-width="${sw}" fill="none" stroke-linecap="round"/>
-      <line class="slope-lab" x1="${pL-6}" y1="${lyL.toFixed(1)}" x2="${xA}" y2="${yA.toFixed(1)}" stroke="${col}" stroke-width="1" opacity=".4"/>
-      <line class="slope-lab" x1="${xS}" y1="${yS.toFixed(1)}" x2="${xS+6}" y2="${lyR.toFixed(1)}" stroke="${col}" stroke-width="1" opacity=".4"/>
-      <circle class="slope-dot" cx="${xA}" cy="${yA.toFixed(1)}" r="${c.hl?5.5:4}" fill="${col}" stroke="${cssv('--surface')}" stroke-width="2" tabindex="0" data-tip="${encodeURIComponent(tA)}"/>
-      <circle class="slope-dot" cx="${xS}" cy="${yS.toFixed(1)}" r="${c.hl?5.5:4}" fill="${col}" stroke="${cssv('--surface')}" stroke-width="2" tabindex="0" data-tip="${encodeURIComponent(tS)}"/>
+      <path class="slope-line" d="${d}" stroke="${col}" stroke-width="${sw}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <line class="slope-lab" x1="${pL-6}" y1="${lyL.toFixed(1)}" x2="${xL}" y2="${Y(v0).toFixed(1)}" stroke="${col}" stroke-width="1" opacity=".4"/>
+      <line class="slope-lab" x1="${xR}" y1="${Y(vN).toFixed(1)}" x2="${xR+6}" y2="${lyR.toFixed(1)}" stroke="${col}" stroke-width="1" opacity=".4"/>
+      ${dots}
       <text class="slope-lab" x="${pL-10}" y="${(lyL-2).toFixed(1)}" text-anchor="end" fill="${col}" font-size="${fs}" font-weight="${fw}">${c.name}</text>
-      <text class="slope-lab" x="${pL-10}" y="${(lyL+10).toFixed(1)}" text-anchor="end" fill="${col}" font-size="${fs}" font-weight="800">${brl(c.ago)}</text>
-      <text class="slope-lab" x="${xS+10}" y="${(lyR-2).toFixed(1)}" text-anchor="start" fill="${col}" font-size="${fs}" font-weight="${fw}">${c.name}</text>
-      <text class="slope-lab" x="${xS+10}" y="${(lyR+10).toFixed(1)}" text-anchor="start" fill="${col}" font-size="${fs}" font-weight="800">${brl(c.set)}</text>
+      <text class="slope-lab" x="${pL-10}" y="${(lyL+10).toFixed(1)}" text-anchor="end" fill="${col}" font-size="${fs}" font-weight="800">${brl(v0)}</text>
+      <text class="slope-lab" x="${xR+10}" y="${(lyR-2).toFixed(1)}" text-anchor="start" fill="${col}" font-size="${fs}" font-weight="${fw}">${c.name}</text>
+      <text class="slope-lab" x="${xR+10}" y="${(lyR+10).toFixed(1)}" text-anchor="start" fill="${col}" font-size="${fs}" font-weight="800">${brl(vN)}</text>
     </g>`;});
-  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução por canal">${g}${cols}${lines}</svg>`;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução por canal de setembro a outubro">${g}${lines}</svg>`;
   bindTips(el);
 }
-function renderPaired(){
-  const el=document.getElementById('paired'); if(!el)return;
-  const max=Math.max(...CANAIS.map(c=>Math.max(c.ago,c.set)));
-  el.innerHTML=CANAIS.filter(c=>!hiddenCh.has(c.key)).map(c=>{const col=cssv(c.color);
-    const dif=c.set-c.ago,up=dif>=0,dcol=up?'var(--pos)':'var(--neg)';
-    const varTxt=`${up?'↑':'↓'} ${(up?'+':'')}${pct(vpct(c.ago,c.set))}`;
-    const tc=`<b>Agosto · ${c.name}</b><span>${brl(c.ago)}</span>`, ts=`<b>Setembro · ${c.name}</b><span>${brl(c.set)}</span>`;
-    return `<div class="pc ${c.hl?'hl':''}"><div class="nm"><i style="background:${col}"></i>${c.name}${c.hl?' ★':''}<span class="pv-var" style="margin-left:auto;font-size:11.5px;font-weight:800;color:${dcol}">${varTxt}</span></div><div class="bars">
-      <div class="b"><span class="mn">Ago</span><div class="tk"><div class="fl hb-fill" style="--w:${(c.ago/max*100).toFixed(1)}%;background:${col};opacity:.55" tabindex="0" data-tip="${encodeURIComponent(tc)}"></div></div><span class="vv">${brl(c.ago)}</span></div>
-      <div class="b"><span class="mn">Set</span><div class="tk"><div class="fl hb-fill" style="--w:${(c.set/max*100).toFixed(1)}%;background:${col}" tabindex="0" data-tip="${encodeURIComponent(ts)}"></div></div><span class="vv">${brl(c.set)}</span></div>
-    </div></div>`;}).join('');
-  bindTips(el);
-}
-/* resumo mensal */
-const MICON={views:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',reach:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',inter:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1.1 1L12 21l7.7-7.5 1.1-1a5.5 5.5 0 0 0 0-7.9z"/></svg>',visits:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',fol:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>'};
-function renderMsum(){
-  const el=document.getElementById('msum'); if(!el)return;
-  el.innerHTML=MSUM.map(m=>{
-    const d=META[m.k],max=Math.max(d.ago,d.set),dif=d.set-d.ago;
-    const comparable=(m.k!=='fol'); const v=comparable?vpct(d.ago,d.set):null;
-    const up=dif>=0,cls=dif===0?'flat':(up?'up':'down');
-    const chip=`<span class="delta ${cls}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="${up?'M5 12l7-7 7 7':'M5 12l7 7 7-7'}"/></svg>${v!=null?pct(Math.abs(v)):nf0(Math.abs(dif))}</span>`;
-    return `<div class="mmet"><div class="t">${MICON[m.k]}${m.label}</div>
-      <div class="pair">
-        <div class="pr"><span class="mn">Ago</span><div class="tk"><div class="fl" style="--w:${(d.ago/max*100).toFixed(1)}%;background:var(--c-ago)" tabindex="0" data-tip="${encodeURIComponent('<b>Agosto · '+m.label+'</b><span>'+nf0(d.ago)+'</span>')}"></div></div><span class="vv" style="color:var(--c-ago)">${milK(d.ago)}</span></div>
-        <div class="pr"><span class="mn">Set</span><div class="tk"><div class="fl" style="--w:${(d.set/max*100).toFixed(1)}%;background:var(--c-set)" tabindex="0" data-tip="${encodeURIComponent('<b>Setembro · '+m.label+'</b><span>'+nf0(d.set)+'</span>')}"></div></div><span class="vv" style="color:var(--c-set)">${milK(d.set)}</span></div>
-      </div>
-      <div class="dif">${chip}<span>${comparable?'diferença':'coberturas diferentes'}</span></div>
-      <div class="cov">${m.cov}</div>${m.note?`<div class="cov" style="margin-top:4px">${m.note}</div>`:''}</div>`;
-  }).join('');
-  bindTips(el);
-}
+/* versão celular do slope: barras por mês */
+function renderPaired(){mbars('paired',CANAIS.filter(c=>!hiddenCh.has(c.key)).map(c=>({k:c.name,c:c.color,hl:c.hl,v:{set:c.set,out:c.out}})),{months:SLOPE_M,fmt:brl,chip:r=>chipVar(r.v.set,r.v.out)});}
 /* cidades com lista expansível */
 function renderCities(mainId,moreId,btnId,items,visN,opts){
   const max=Math.max(...items.map(i=>i.v),1); const o=Object.assign({max},opts||{});
@@ -992,14 +1083,15 @@ function renderCities(mainId,moreId,btnId,items,visN,opts){
 }
 
 /* ==================== CELULARES ==================== */
-const HLICONS={Resultados:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-6"/></svg>',Atendimentos:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',Pacientes:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>',Feedbacks:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>','Localização':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>'};
+/* capas reais dos destaques (perfil atual), embutidas para funcionar offline */
+const HLCAPAS={"Feedbacks": "data:image/jpeg;base64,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", "Localização": "data:image/jpeg;base64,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", "Pacientes": "data:image/jpeg;base64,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", "Resultados": "data:image/jpeg;base64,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", "Atendimentos": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCACQAJADASIAAhEBAxEB/8QAHQAAAwADAQEBAQAAAAAAAAAAAAcIBAUGAwkCAf/EAD8QAAEDAwIDBQYDBQcFAQAAAAECAwQABQYHEQgSIRMxQVFhInGBgpGSFGKhFTJCcrEWI0RTY4OjJ0NSosFz/8QAGgEAAgMBAQAAAAAAAAAAAAAABAUBAgMABv/EADMRAAEDAgMECAYDAQEAAAAAAAEAAgMEEQUhURITMUEUIjIzYXGBoRU0Q5HB0SOx8ELh/9oADAMBAAIRAxEAPwD5/wBFFFcuRRRTD0s0byTVe4qatTIYtrKgJNxkAhln0/Mrb+EdfPYdaq5wYNpxyUgEmwS+baW84httCluLISlKRuST3ACnhgXCrnOYIalXBhvH7c5sQ5cAQ8oeaWR7X3ctUjZcQ004cbe1Jf2mZEpG4kOoS5MdP+mjuaT69PVRpeZhxC5Lf1OM2kizQVbgdieZ9Q9XD3fKB76GbJNP3IsNSsaiqgpcpTc6BdLbuGDS3BWESMtu7s53YE/jpQitE+jaDzH7jW3ZzTRLDjy2exQHXEdOeHawsn/cd2J+tTVJlPzH1vyXnHn1ndTjqipR95PWvKtRh+13ryfZKZMcf9JgHnmqhVxNY1GHJFx+5cg7gC02PoCaE8TWNSRySsfuXIe8EtOD6Eipeoq3wyn091h8bq9R9gqaezTRLMTy3ixQGnF9OeZawgj/AHGtyPrWouPDBpbnTC5GJXd2C7sSPwMoSmgfVtZ5h9wqfK9Y0p+G+h+M84y+g7pcaUUqHuI61U4fs908j3W8eOP+qwHyyKy894Vc5w9Dsq3sN5Bbm9yXLeCXkjzUyfa+3mpHuNLZcW24hSHEEpUlQ2II7wRVfYfxC5LYFNs3Yi8wU7A9seV9I9HB3/MD76Yd6xDTTiOt7sljaHkSUbmQ0hLcxo/6iO51Pr19FCsnSTQd8LjUJtT1UFVlEbHQr5+UUw9U9G8k0ouIaurIftryiI1xjgll70/Krb+E9fLcdaXlEtcHjaaclsQQbFFFFFWUIooph6N6WTdV8wYtTRWzbWAHp8tI37FkHw/Mo9Ejz69wNVc4MBc7gpAJNgum0F0Gm6rXH9oXDtYmKxHOV+QnouQsdeyb9e7dXckHzIFUtn+q1o0ytiMQwiLFakw09kS0kFmF5gD+NzxJO+x79z0o1Vz+DplYIuEYghEOS0wGyWf8EyR0AP8AmK333PUbk95FTGSVEkkknqSaHggNSd7L2eQ/JSzEcR3F4ID1uZ08AsifcJV0mPTJsh2TKfVzOPOqKlLPmSaxqKKagWyC80SSblFFFFcoRRRRXLkUUUVy5FZMC4SrXMZmQpDsaUwrmbeaUUqQfMEVjUVxF8ipBINwqdwDVa0am2xeIZvFiuyZieyBdSAzN8gR/A54gjbc92x6VNOvWg03Sm4/tC39rLxWW5ysSFdVx1nr2Tnr37K7lAeYIrxBKSCCQR1BFU5pVn8HU2wSsIy9CJkl1gtgvf41kDqCf8xO2+46nYHvBpVNAaY72Ls8x+QvS4diO/tBOetyOvgVAFFMPWTSybpRmD9qdK3ra+C9AlqG3bMk+P5knooefXuIpeUQ1weA5vBMyCDYr9NNrecQ22lS1rISlKRuST3ACvoDh9lh8OWjXbyWm1ZFMCXH0nvdlrT7LX8rY339yj41N3Ctgacw1NYuEprnt1gQJzgI3Sp3fZpJ+b2vkNM7iFzBV/zI2llzmg2YFnYHop89XFfDon5TQ0jd/MIeQzKxqqjosBlHE5BKq4T5N0nSJsx5b8uS4XXXVnqtRO5NY1FZ9ls07IrvBtNsjrk3Cc8lhhlHetajsB6e/wAB1ptkAvG5uPiVgUAg9xB9x3q0hgeknDNZYEnOWW8nzOU32qInZB4Dz7NpWyUoB6c6+p2O3kMGPxGaM5ov9l5Zps1AgOeymUmM072Y8yWwlaPeneqbegR3Qmt6skgDtP2o7oquck4RrLmUEX7SbKoU23PdRDlvdohPol5IJB/KtO48TXM43wU59c5wReZVqtEFJ9t4P/iFkflQkAH4qFTthUNBODYNv4jgps8N/CgEHuIPuO9WbIc4f+H9P4VUVOZ5S10cKkolFCvUn+6a9w3UPGvOBrrolqa6LLmGBR7I0+eRqcWmylonoCXWglbfv7h49KjbOiv0Jo6rpAHaf+qNq2mP47c8pujNttMRcqY71CE9AkDvUonoAPEmmrxA6DvaQ3SLOtshc7FLooiJKWQVtK237JZHQnbqlQ/eAPiDW7xyWjSbRVORRW0f2gyFwJZdUnfkSSrk+CUpKtvFShv3VlPMWNGwLk5BRDRkyubNkGi58vDzWCzw6MwGGzkOZW23SXBuGQEkD4rUnf4CtBmOgt9xy3rultlR73bEJK1ORRs4lI71cm55gPNJO1LCdOk3OW7LmvuSZTyuZbryitSj5kmu50n1Gn4NkMRH4hxVlkupblRid0AE7dokeCk777jv7jWTmVLBth9zpZatkopHbsxloPO9z6jgl9WTb58m1zo82G8tiXGcDrTqD1QoHcGmFrriUfE88kJhNpbhXBsS220DZKCSQtI9OYEj30tKJjeJWBw4FBTROglLDxBVQ5hZYfEbo128ZptORQwpxhI72paE+01/K4Ntvek+FfP51tbLi23EqQtBKVJUNiCO8EVX3D1mCrBmQtLznLBvIDOxPRL46tq+PVPzCljxU4GnD9TX7hFa5Ldf0Gc2ANkpd32dSPm9r5xS2Nu4mMPI5hetpajpUAlPEZFPPhgtzOC6JXfLZCB2s5b0zcjYltkFDafisL+6kDKkuzJL0l9ZW+8tTjij3qUo7k/U1SuZsnDuG2w2dPsOOxIUVW3TcqHar/UGplrXDxtbcup9glOOSddkWgv6lFUlwUY8xddV5dyfQFG0W5x1n0ccUlsH7Sv61NtU1wQXdqFqjdYDqgk3C1LDfqptxCtvtKj8KPf2UtobdIZfVJnVrLJWbakZLepTil9vNcQ0Cf3GUKKG0j0CUj9fOuLrptRbI7jefZPaXklK4dykNdfEdoSk/FJB+NczUjgsJSS87XG62djyO8YzL/GWW6zrbK8XYb6mlH3lJG/xre3vVfOcjiGHdcuvcyIobKZdmL5Fe8AgH41x9FdYKBI4CwOSO4beFFFFSqKxcSlL1H4MslhXA9tJxhTiY7i+qkpY5Hm+vohRR7ulLq5QnM94e7Ou2pL03HHNn2EdVcqApKun8ikq9wNMDTdBxLgxze5yByftpySlnfpzBfZxk7fMFVOGnuo9006urkqCEvw39hJiOEhLoHcQf4VDrsfXxFCTRueNpnFpuP0nQmYzYbNwc2x++RXHV0GEYxLy/J7daojalF1xKnVgdGmgQVrPkAP12HjVD5zjulkMW26ZPb3rRMuzXbhmIVg77JKgpKAUggqA3AG53rkJ2sOLYVapFu05spYkvjZdxko2I9dlEqWR4c2wHkazFW+VtomG5+33WZw+OB955BYchxPpyutPxH3ti5563DjqCk2yKmOsjwWVFZHwCkj370n69JEh2U+6++4t151RWtxZ3UpRO5JPiSa86Khi3UYYOSAqZjPK6U8yvWLJdhyWZLCyh9laXG1DvSpJ3B+op/cT9uZzrRK0ZbHQO1grZmbgbkNvAIcT8FlH21PlU1hjJzHhtv1nV7bjUSbFTv12KR2qP1IoPEBs7Euh9im2Bydd8Wov6he/E0RGw3H4qOiPxuwHohogf1qXqqHiaAk4bj8pHVH43cH0W0SP6VL1Wwz5ceqwxv5s+Q/pFdXpnmj2nmeWLJWQpQt8kLdQnvWyd0uJ+KFK+O1cpRR5F0ra4tcHDkqi4zMJYZyGy59auV215HHQh11v90vJQChe/wCdrb7DUu1YdmeOonBRdmJf97LxZxYZcJ3KQwtLif8AicKPdUeHoTVGcLIuuaNsSN4OF/2iiv6lJUoJSCVE7ADvJrNuVluVmW0i5W6ZCW6nmbTKYW0VjzHMBuPdV0HY2usGtnjtimZPfrbZbcjnnXGQiMyPDmWoAE+g33PoDWsqieDDHWrzq+Z7yQU2e3uyUbjfZxRS0k/RaqhxsLrWnj3sjWarseLS9wcJw3DdJ7KsBiEw3Klbd5QgFDW/qpXOs+oB8an7SPDkZtm0KDIKhCYBlSOUd6Ebez8yikfE1+tZ8oezHVPK7s6sqQ5PcZZ3P7rTZ7NA+1A+ppu8MdiTFs97v745RIcEVCz4NtjmWfqR9tCVUhhgLhxTGBoq64A9kf0Fw3EjcVy9QxG7VKm4cNpCUJ/7ZVusj39QfdtSgrd5jflZPlN3u6iSJklbiN/BG+yR8EgVpK2p493E1h5BAVcu9nfIOZRRRRWyHRVQ8MpEnDcgir6o/G7Eei2gD/SpeqoeGUCNhuQSl9EfjdyfRDQJ/rQGJ9wfRNsE+bHkV4Zm8cx4bbDeE+241EhSlbddikdkv9SamWqD4YLiznWiV3xKQsdrBW9D2J3IbeBW2r4LK/tpAyozsOS9GfQUPsrU24k96VJOxH1FVw87O3FofYrfHI+uyXUW9QvKiiimKRKvuGgC8cPWrdlHtOdnIWE+q4nT9W6kEHcA+YBqr+Bu7tKyLMMbfILVzgNv8hP73ZqKFfo8PpUxZDZ3cdv91tEgFL1ulOxVg+BbWU//ACqN7RR1R1qeJ3mFS3CNhVphQ8k1RyNpKrdjqFpiFxIIQ4lHO66Ae9SUlKU+qj47UyMQzq38XOFZfi19tcSBeoe8i3KbJUWkq3DTgJ68yVAJXtsCFdw32rks63014N8asidmp+TKaU8B0UQ6oyF7/KlCfjSj4V8pVjOtePhThTHuvaW13Y9/aJ3R/wAiUVUi93ItsghdHTngRn6/pJ6VFegyn4shstyGFqacbPelaSQofAg1WPArFCL3m90X0aiwmG1K8t1rV/RFKXibxgYtrVkzTaOWPPcTcWum24eTzK/9+enJw9j+xPDXqXlzu6HJgfbYPdv2bPZo/wCRxQqXG7UPSR7uqIP/ADf2UjTpP4ubJknr2zq3fuUT/wDaqy8/9NNAUxR/dzXISWPI9vI6r+IClfbU66a47/abObFa1J5mVyEre/8AzR7Sv0Tt8ab/ABQ5DzO2OwtqHQLnPJHmfYR/Rf1oKq/kmjh9SiKD+GmmqTx7I9f8FO1FFFMUmRRRRXLkVTWGPHDuG2/XhXsOOxJspO/TcqHZI/UCpqixnZklmMwgrfeWlttI71KUdgPqaf3E/cWcF0StGJR1jtZy2YewOxLbIC3FfFYR91LsQO1sRan2Ce4HH13y6C3qUjOFbPE4fqaxb5TvJbr+gQXCTslLu+7Sj83s/OaZ3ELh6rBmRuzLfLBvIL24HRL46OJ+PRXzGpBacWy4hxtSkLQQpKknYgjuINfQHD71D4jdGuwkutpyKGEtvqPe1LQn2Xf5XBvv71DwrKR24mE3I5FNqqn6VAYhxGYUvUVk3CBJtc6RCmMrYlxnC060sdUKB2IrGpsDfMLxpBBsUxNDM4Rp5qnjt7kOckBL34eWT3Bh0ciif5dwr5acfEborOm662ddsjqVbs3kNJDrad0tvdA9ufD2B2nqCryNSxVLabcYl7wrFGLFdrG1fVwG+zgy1yS042kDZKV+yrm2HQEbHbod++qOBvcI2mljLDDMbC9wf9qtlxt5GwvJ8YxKEUiNZYJeW2juQp0hKEn3IbB+apktF0fsl2gXOKdpMF9uS0R/5IUFD9RWbl2VXLN8luWQXd0O3G4Ol10pGyR4BKR4JSAAB5AVpalosLLGom3spkCsPi9xd3Nm9Pc1x+K5MTe2UQEJaTzFanNnY6enieZwfCv1xFPR9JtCcN0tivJVcJQQ7N5D+8ls87ij6KeUNvRJ8q4TSPixummmIN43OsTV6jQiowHVyOyWwCSeRXsq5kgk7bbEA7d22yc1Az286lZTMyG+PJXMkbJS22Nm2Gx+62geCR9SSSepNVDTexRk1TFsueztPFj4a/dNjhgx4yLreb6tHSM0mIyT/wCazzK/9UgfNS11ayH+0uoV8mIXzR23vwzJ8ORv2Bt7yCfjW40/1lmYBjNys8a2MvuSXFPMyFOFJaWpITuQB7QGwI6ilmSVEkkknqSfGh4oX9IfK/yCrPUR9EjgjOeZPmv5RRRRiWooorJt8CTdJ0eFDZW/LkuBpppA6rUTsBXE2zKkAk2CavD1h6r/AJkLs83zQbMA9uR0U+ejafh1V8opY8VOeJzDU1+3xXee3WBBgtkHdKnd93VD5vZ+QVSOYXqHw5aNdhGdbVkUwKbYUO92WtPtO/ytjbb3JHjXz+dcW84txxSlrWSpSlHcknvJNKY3b+YzchkF7Klp+iwCI8TmV+aYejeqc3SjMGLq0FvW18BmfESdu2ZJ8PzJPVJ8+ncTS8oolzQ8FruC2BINwr/1VwCDqbYIub4gtEyS6wHCGf8AGsgdCB/mJ222PU7Ed4FTGQUkgggjoQa9tBdeZulNx/Z9w7WXistzmfjp6rjrPTtW/Xu3T3KA8wDVLZ/pTaNTbYjL8IlRXZMxPakNKAZm+ZB/gc8CDtue/Y9aHgnNMd1L2eR/BSzEcO3954B1uY18QpiorJn2+Va5j0ObHdjSmFcrjLqSlSD5EGsamoN8wvNEEGxRRRRXKEUUUVy5FFFFcuRRRWTAt8q6TGYcKO7JlPq5W2WklSlnyAFcTbMqQCTYLHAKiAAST0AFU5pVgEHTKwSs3y9aIclpguAPf4JkjqSP8xW+2w6jcDvJowDSm0aZWxeX5vKitSYae1AdUCzC8iT/ABueAA32PduetTTr1rzN1WuP7Pt/axMViOczEdXRchY6dq569+ye5IPmSaVTTmpO6i7PM/gL0uHYduLTzjrchp4lczrJqnN1XzB+6uhbNtYBZgRFHfsWQfH8yj1UfPp3AUvKKKIa0MAa3gmZJJuUUUUVZQimHpZrJkmlFxU7ang/bXlAybdIJLL3r+VW38Q6+e46UvKKq5oeNlwyUgkG4X0DsuX6acR1vajP7Q8iSjYR3VpbmNH/AE19zqfTr6pFLzMOHrJbApx60gXmCncjsRyvpHq2e/5SfdUgturZcQ42tSHEEKSpJ2II7iDTwwLiqznD0NRbg+3kFub2AbuBJeSPJLw9r7uahmxzQdybjQrGopYKrOUWOoWJJivw31sSWXGX0HZTbqSlQ94PWvKqDt3E/pbnTCI+W2h2C7sAfx0USmgfRxA5h9orbs4XolmJ5rPfYDTi+vJDugQR/tu7kfStRiGz3rCPdKZMDf8ASeD55KZaKqFXDLjUkc8XILlyHuIDTg+oAoTwy41GHPKyC5cg7yQ02PqQat8Tp9fZYfBKvQfcKXq9Y0V+Y+hiMy48+s7JbaSVKPuA61Sr2F6JYcea8X2A64jryTLoFk/7bWxP0rUXHif0twVhcfErQ7Od2IH4GKIrRPq4scx+01U4htd0wn2W8eBv+q8DyzK5rD+HrJb+pt67AWaCrYnthzPqHo2O75iPdTDvWX6acONvdjMbTMiUjYx2lpcmOn/UX3NJ9Onok1N2e8VWc5gh2Lb328ftzm4LdvJDyh5KePtfby0j3HVvOLccWpbiyVKUo7kk95JrJ0c0/fGw0CbU9LBS5xC51KYOqesmSar3EO3V4MW1lRMa3RyQyz6/mVt/EevlsOlLyiiiWtDBstGS2JJNyiiiirKF/9k="};
 const FEEDTONES=['#0e6b4e','#1f9d74','#57d3ab','#d4af37','#e8dcc0','#14271e','#2a8f6b','#b9945f','#0f1e17'];
 const feedCSS=(tones)=>tones.map((c,i)=>{const vid=(i===0||i===4);const g=i%2?`linear-gradient(135deg,${c},${tones[(i+3)%9]})`:`linear-gradient(160deg,${c},${tones[(i+2)%9]})`;return `<div class="cell" style="background:${g}">${vid?'<span class="pv"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>':''}</div>`;}).join('');
 const statusBar=`<div class="ig__status"><span>14:01</span><span class="r"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h3v-6H2zM7 20h3V9H7zM12 20h3V4h-3zM17 20h3v-9h-3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 5C7 5 3 8 1 12c2 4 6 7 11 7s9-3 11-7c-2-4-6-7-11-7z" opacity=".9"/></svg><span style="font-size:10px">89</span></span></div>`;
 function phoneHTML(o){
   const hl = o.reconHl
     ? Array.from({length:5}).map(()=>`<div class="h"><div class="ring" style="color:var(--ig-dim)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/></svg></div><span style="color:var(--ig-dim)">-</span></div>`).join('')
-    : ['Resultados','Atendimentos','Pacientes','Feedbacks','Localização'].map(n=>`<div class="h"><div class="ring">${HLICONS[n]}</div><span>${n}</span></div>`).join('');
+    : ['Resultados','Atendimentos','Pacientes','Feedbacks','Localização'].map(n=>`<div class="h"><div class="ring img"><img src="${HLCAPAS[n]}" alt="" width="50" height="50" decoding="async"></div><span>${n}</span></div>`).join('');
   const linkLine = o.link ? `<div class="ig__link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>${o.link}</div>` : '';
   const btns = o.whatsapp
     ? `<div class="b follow">Seguindo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div><div class="b">Mensagem</div><div class="b">WhatsApp</div>`
@@ -1020,40 +1112,56 @@ function phoneHTML(o){
 const tonesBefore=['#14271e','#1f6b50','#2a8f6b','#3a4842','#57d3ab','#0e6b4e','#2a2320','#1f9d74','#0f1e17'];
 document.getElementById('phoneBefore').innerHTML=phoneHTML({posts:GROWTH.postsAntes,followers:GROWTH.de,seguindo:GROWTH.seguindoAntes,bio:BIO.antes,link:BIO.linkAntes,reconHl:true,whatsapp:false,tones:tonesBefore,recon:'Reconstrução do perfil anterior · link ilustrativo'});
 document.getElementById('phoneAfter').innerHTML=phoneHTML({posts:GROWTH.postsDepois,followers:GROWTH.para,seguindo:GROWTH.seguindoDepois,bio:BIO.atual,link:BIO.linkAtual,reconHl:false,whatsapp:true,tones:FEEDTONES,recon:'Reprodução do perfil atual'});
-document.getElementById('midFollowers').innerHTML=`<span class="big"><svg class="up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>+${GROWTH.diff}</span><span class="l1">seguidores</span><span class="l2">De ${nf0(GROWTH.de)} para ${nf0(GROWTH.para)} (+6,8%)</span>`;
+document.getElementById('midFollowers').innerHTML=`<span class="big"><svg class="up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>+${nf0(GROWTH.para-GROWTH.de)}</span><span class="l1">seguidores desde o início</span><span class="l2">De ${nf0(GROWTH.de)} para ${nf0(GROWTH.para)} (+${pct(vpct(GROWTH.de,GROWTH.para))})</span>`;
 
 /* ==================== KPIs ==================== */
 function deltaChip(v){const up=v>=0;const cls=v===0?'flat':(up?'up':'down');return `<span class="delta ${cls}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="${up?'M5 12l7-7 7 7':'M5 12l7 7 7-7'}"/></svg>${pct(Math.abs(v))}</span>`;}
-const ICN={grow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>',eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1.1 1L12 21l7.7-7.5 1.1-1a5.5 5.5 0 0 0 0-7.9z"/></svg>',click:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3v3M5 5l2 2M3 9h3"/><path d="M11 11l9 4-4 2-2 4-3-10z"/></svg>',money:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg>',up:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 7-7"/><path d="M21 8v-4h-4"/></svg>',pct:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></svg>',mobile:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>',star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>'};
+const ICN={grow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>',eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8l1.1 1L12 21l7.7-7.5 1.1-1a5.5 5.5 0 0 0 0-7.9z"/></svg>',click:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3v3M5 5l2 2M3 9h3"/><path d="M11 11l9 4-4 2-2 4-3-10z"/></svg>',money:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg>',up:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 7-7"/><path d="M21 8v-4h-4"/></svg>',pct:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></svg>',reach:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg>',save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',reel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>',target:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',mobile:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>',star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>'};
 function kpiEl(lab,ic,vHtml,sub){return `<div class="kpi"><div class="lab">${ic}${lab}</div><div class="v ${vHtml.g?'g':''}">${vHtml.h}</div><div class="sub">${sub}</div></div>`;}
+/* contador com sinal: valor absoluto animado e prefixo + ou - */
+function QTD_ORG(m){return ORIGENS.find(o=>o.k===ORG.name)[m].q;}
+const signedCount=(v,fmt)=>`<span class="count" data-to="${Math.abs(v).toFixed(2)}"${fmt?` data-fmt="${fmt}"`:''} data-prefix="${v<0?'-':'+'}">${v<0?'-':'+'}0</span>`;
 document.getElementById('kpisVisao').innerHTML=
-  kpiEl('Crescimento de seguidores',ICN.grow,{h:`<span class="count" data-to="163" data-prefix="+">+0</span>`,g:true},`<span class="per">De 2.400 para 2.563 (+6,8%)</span>`)+
-  kpiEl('Visualizações',ICN.eye,{h:`<span class="count" data-to="342355" data-fmt="mil">0</span>`},`${deltaChip(vpct(META.views.ago,META.views.set))}<span class="per">vs agosto</span>`)+
-  kpiEl('Interações',ICN.heart,{h:`<span class="count" data-to="1401">0</span>`,g:true},`${deltaChip(vpct(META.inter.ago,META.inter.set))}<span class="per">vs agosto</span>`)+
-  kpiEl('Fechamentos do orgânico',ICN.money,{h:`<span class="count" data-to="${ORG.set}" data-fmt="brl">R$ 0</span>`,g:true},`<span class="per">setembro, ${ORG_POS_S}º lugar</span>`);
+  kpiEl('Seguidores',ICN.grow,{h:`<span class="count" data-to="${GROWTH.para}">0</span>`,g:true},`${deltaChip(vpct(GROWTH.set,GROWTH.para))}<span class="per">+${nf0(GROWTH.para-GROWTH.set)} vs setembro</span>`)+
+  kpiEl('Faturamento de outubro',ICN.money,{h:`<span class="count" data-to="${TOT.out.toFixed(2)}" data-fmt="brl">R$ 0</span>`},`${deltaChip(vpct(TOT.set,TOT.out))}<span class="per">vs setembro</span>`)+
+  kpiEl('Meta atingida',ICN.target,{h:`<span class="count" data-to="${PCT_META.toFixed(2)}" data-fmt="pct" data-dec="1">0%</span>`,g:true},`<span class="per">setembro: ${pct(PCT_META_SET,1)}</span>`)+
+  kpiEl('Fechamentos do orgânico',ICN.money,{h:`<span class="count" data-to="${ORG.out.toFixed(2)}" data-fmt="brl">R$ 0</span>`},`${deltaChip(vpct(ORG.set,ORG.out))}<span class="per">${ORG_POS.out}º lugar em outubro</span>`);
+document.getElementById('kpisReels').innerHTML=REELS.map(r=>kpiEl(r.k,ICN[r.ic],{h:r.txt!=null?r.txt:`<span class="count" data-to="${r.v}">0</span>`,g:r.k==='Compartilhamentos'||r.k==='Salvamentos'},'<span class="per">29/09 a 29/10</span>')).join('');
+document.getElementById('kpisCom').innerHTML=
+  kpiEl('Leads fechados',ICN.grow,{h:`<span class="count" data-to="${QTD.out}">0</span>`},`<span class="per">setembro: ${QTD.set}</span>`)+
+  kpiEl('Ticket médio',ICN.money,{h:`<span class="count" data-to="${TICKET.out.toFixed(2)}" data-fmt="brl">R$ 0</span>`,g:true},`${deltaChip(vpct(TICKET.set,TICKET.out))}<span class="per">vs setembro</span>`)+
+  kpiEl('Com follow-up da Andreza',ICN.chat,{h:`<span class="count" data-to="${FOLLOW.q}">0</span>`},`<span class="per">${brl(FOLLOW.v)} · ${pct(FOLLOW.v/TOT.out*100,1)} do mês</span>`)+
+  kpiEl('Leads de meses anteriores',ICN.cal,{h:`<span class="count" data-to="${ANTERIORES.q}">0</span>`},`<span class="per">fechados em outubro · ${brl(ANTERIORES.v)}</span>`);
+document.getElementById('kpisCrc').innerHTML=
+  kpiEl('Comparecimentos',ICN.grow,{h:`<span class="count" data-to="${CRC.total}">0</span>`,g:true},'<span class="per">agendados pelo CRC</span>')+
+  kpiEl('Nos finais de semana',ICN.cal,{h:`<span class="count" data-to="${CRC.fds}">0</span>`},'<span class="per">agendamentos da Verônica</span>')+
+  kpiEl('Conversão',ICN.pct,{h:`<span class="count" data-to="${(CRC.fech/CRC.comp*100).toFixed(2)}" data-fmt="pct" data-dec="1">0%</span>`,g:true},`<span class="per">${CRC.fech} fechamentos de ${CRC.comp} comparecimentos</span>`);
+document.getElementById('funilObs').textContent=`Conversão aproximada: fechamentos do mês divididos pelos comparecimentos do mês, e parte dos fechamentos vem de leads de meses anteriores. Ficam fora da agenda do CRC: Outros ou só subiu (${CRC.outros} comparecimento registrado), Cristiana e Andreza, que agendam por conta própria.`;
 document.getElementById('kpisWpp').innerHTML=
-  kpiEl('Cliques no total',ICN.click,{h:`<span class="count" data-to="81">0</span>`,g:true},`<span class="per">01 a 30/09</span>`)+
-  kpiEl('Maior volume em um dia',ICN.up,{h:`<span class="count" data-to="12">0</span>`},`<span class="per">em 21/09</span>`)+
-  kpiEl('Acessos por celular',ICN.mobile,{h:`<span class="count" data-to="78">0</span>`},`<span class="per">de 82 registros</span>`);
+  kpiEl('Cliques em outubro',ICN.click,{h:`<span class="count" data-to="${WPP.out.total}">0</span>`,g:true},`${deltaChip(vpct(WPP.set.total,WPP.out.total))}<span class="per">setembro: ${WPP.set.total}</span>`)+
+  kpiEl('Maior volume em um dia',ICN.up,{h:`<span class="count" data-to="${WPP.out.pico.v}">0</span>`},`<span class="per">em ${WPP.out.pico.d} · setembro: ${WPP.set.pico.v} em ${WPP.set.pico.d}</span>`)+
+  kpiEl('Vindos do Instagram',ICN.heart,{h:`<span class="count" data-to="${WPP.fontes[0].v}">0</span>`,g:true},`<span class="per">${pct(WPP.fontes[0].v/WPP.out.total*100,1)} dos cliques de outubro</span>`)+
+  kpiEl('Acessos por celular',ICN.mobile,{h:`<span class="count" data-to="${WPP.disp[0].out}">0</span>`},`<span class="per">${pct(WPP.disp[0].out/WPP.out.base*100,1)} dos cliques · setembro: ${pct(WPP.disp[0].set/WPP.set.base*100,1)}</span>`);
+{const df=WPP.cidades.filter(c=>c.k==='Brasília'||c.k==='Plano Piloto').reduce((a,c)=>a+c.v,0);
+ document.getElementById('wppCidObs').textContent=`Cidades como informadas na exportação, sem UF. Brasília e Plano Piloto somam ${df} cliques (${pct(df/WPP.out.total*100,1)}); em setembro o DF aparecia reunido em Brasília - DF, com ${WPP.cidSet.df} de ${WPP.set.base} registros (${pct(WPP.cidSet.df/WPP.set.base*100,1)}).`;}
 document.getElementById('kpisOrg').innerHTML=
-  kpiEl('Orgânico em agosto',ICN.money,{h:`<span class="count" data-to="${ORG.ago}" data-fmt="brl">R$ 0</span>`},`<span class="per">${ORG_POS_A}º lugar · 01 a 31/08</span>`)+
-  kpiEl('Orgânico em setembro',ICN.money,{h:`<span class="count" data-to="${ORG.set}" data-fmt="brl">R$ 0</span>`,g:true},`<span class="per">${ORG_POS_S}º lugar · 01 a 30/09</span>`)+
-  kpiEl('Diferença',ICN.up,{h:`<span class="count" data-to="${ORG.set-ORG.ago}" data-fmt="brl" data-prefix="+">+R$ 0</span>`,g:true},`${deltaChip(vpct(ORG.ago,ORG.set))}<span class="per">no mês</span>`)+
-  kpiEl('Participação',ICN.pct,{h:`<span class="count" data-to="${PART_S}" data-fmt="pct" data-dec="2">0%</span>`,g:true},`<span class="per">agosto: ${pct(PART_A,2)}</span>`);
-document.getElementById('igObs').textContent='Interações subiram 25,65% no período disponível. Visualizações, alcance e visitas recuaram. As séries não separam orgânico de pago.';
+  kpiEl('Orgânico em setembro',ICN.money,{h:`<span class="count" data-to="${ORG.set.toFixed(2)}" data-fmt="brl">R$ 0</span>`},`<span class="per">${ORG_POS.set}º lugar · ${QTD_ORG('set')} fechamentos</span>`)+
+  kpiEl('Orgânico em outubro',ICN.money,{h:`<span class="count" data-to="${ORG.out.toFixed(2)}" data-fmt="brl">R$ 0</span>`,g:true},`<span class="per">${ORG_POS.out}º lugar · ${QTD_ORG('out')} fechamentos</span>`)+
+  kpiEl('Diferença',ICN.up,{h:signedCount(ORG.out-ORG.set,'brl')},`${deltaChip(vpct(ORG.set,ORG.out))}<span class="per">setembro para outubro</span>`)+
+  kpiEl('Participação',ICN.pct,{h:`<span class="count" data-to="${PART.out.toFixed(2)}" data-fmt="pct" data-dec="2">0%</span>`,g:true},`<span class="per">setembro: ${pct(PART.set,2)}</span>`);
 
 /* ==================== REGISTRO ==================== */
-let igMetric='views';
-function chartIG(){const m=META[igMetric];const hl=igMetric==='reach'?[{y:9954,color:'--c-ago'},{y:7906,color:'--c-set'}]:null;
-  multiLine('chartIG',[{name:'Agosto',color:'--c-ago',data:m.a.map((y,i)=>({x:i+1,y})),op:.85},{name:'Setembro',color:'--c-set',data:m.s.map((y,i)=>({x:i+1,y})),w:2.7}],{maxX:31,tip:v=>nf0(v)+' '+m.label.toLowerCase(),hlines:hl});}
-let wppSerie='dia';
-function chartWpp(){if(wppSerie==='dia')multiLine('chartWpp',[{name:'Cliques',color:'--brand',data:WPP.cliq.map((y,i)=>({x:i+1,y})),w:2.7}],{maxX:30,tip:v=>nf0(v)+' clique(s)'});else{let a=0;const cum=WPP.cliq.map(v=>a+=v);multiLine('chartWpp',[{name:'Acumulado',color:'--accent',data:cum.map((y,i)=>({x:i+1,y})),w:2.7}],{maxX:30,tip:v=>nf0(v)+' acumulados'});}}
-function hDisp(){hbar('hDisp',WPP.disp.map((d,i)=>({k:d.k,v:d.v,color:i===0?'--brand':'--c-raphael'})),{base:WPP.cidBase});}
-function hSO(){hbar('hSO',WPP.so.map((d,i)=>({k:d.k,v:d.v,color:i===0?'--brand':(i===1?'--c-impus':'--c-raphael')})),{base:WPP.cidBase});}
-function hPais(){hbar('hPais',WPP.paises.map((p,i)=>({k:p.k,v:p.v,ext:p.ext,color:i===0?'--brand':'--c-google'})),{base:WPP.paises.reduce((a,p)=>a+p.v,0)});}
-function hRank(){hbar('hRank',[...ORIGENS].sort((a,b)=>b.set-a.set).map(o=>({k:o.k,v:o.set,color:o.c})),{valFmt:v=>brl(v),base:TOTAL_SET});}
-function qtdOrig(){hbar('qtdOrig',[...ORIGENS].sort((a,b)=>b.q-a.q).map(o=>({k:o.k,v:o.q,color:o.c})),{valFmt:v=>nf0(v)+(v===1?' lead':' leads'),base:QTD_SET});}
-function ticketOrig(){hbar('ticketOrig',[...ORIGENS].map(o=>({k:o.k,v:o.set/o.q,color:o.c})).sort((a,b)=>b.v-a.v),{valFmt:v=>brl(v)});}
+const wppRows=arr=>arr.map((d,i)=>({k:d.k,c:CAT[i],v:{set:d.set,out:d.out}}));
+const wppFmt=v=>nf0(v)+(v===1?' clique':' cliques');
+function hDisp(){mbars('hDisp',wppRows(WPP.disp),{fmt:wppFmt});}
+function hSO(){mbars('hSO',wppRows(WPP.so),{fmt:wppFmt});}
+function hFonte(){hbar('hFonte',WPP.fontes.map((d,i)=>({k:d.k,v:d.v,color:CAT[i]})),{base:WPP.out.total});}
+function hPais(){mbars('hPais',wppRows(WPP.paises),{fmt:wppFmt,chip:r=>r.v.out===0?'<span class="mb-tag">sem cliques</span>':chipVar(r.v.set,r.v.out)});}
+const byOut=()=>[...ORIGENS].sort((a,b)=>(b.out.v-a.out.v)||(b.set.v-a.set.v));
+function fatOrig(){mbars('fatOrig',byOut().map(o=>({k:o.k,c:o.c,hl:o.hl,v:{set:o.set.v,out:o.out.v}})),{fmt:brl});}
+function qtdOrig(){mbars('qtdOrig',byOut().map(o=>({k:o.k,c:o.c,hl:o.hl,v:{set:o.set.q,out:o.out.q}})),{fmt:v=>nf0(v)+(v===1?' lead':' leads')});}
+function ticketOrig(){mbars('ticketOrig',byOut().map(o=>({k:o.k,c:o.c,hl:o.hl,v:{set:o.set.q?o.set.v/o.set.q:null,out:o.out.q?o.out.v/o.out.q:null}})),{fmt:brl,chip:r=>(r.v.set&&r.v.out)?deltaChip(vpct(r.v.set,r.v.out)):(r.v.out?'<span class="mb-tag gold">novo</span>':'<span class="mb-tag">sem fechamento</span>')});}
+function funil(){mbars('funil',CRC.rows.map(r=>({k:r.k,c:r.c,hl:r.hl,v:{comp:r.comp,fech:r.fech}})),{series:[{k:'comp',s:'Comp.',l:'Compareceram',c:'--m-set'},{k:'fech',s:'Fech.',l:'Fecharam',c:'--m-out'}],fmt:nf0,chip:r=>`<span class="mb-tag${r.v.comp&&r.v.fech/r.v.comp>=.4?' gold':''}">${pct(r.v.fech/r.v.comp*100,1)} conversão</span>`});}
 /* medidor de meta: arco semicircular 0 a 120% */
 function gauge(elId){
   const el=document.getElementById(elId); if(!el)return;
@@ -1080,29 +1188,39 @@ function gauge(elId){
   bindTips(el);
 }
 function renderMeta(){
+  const cmp=document.getElementById('mfCmp'); if(cmp)cmp.innerHTML=`${deltaChip(vpct(TOT.set,TOT.out))}<span>setembro: ${brl(TOT.set)} · ${pct(PCT_META_SET,1)} da meta</span>`;
   const mb=document.getElementById('metaBadge'); if(mb)mb.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Meta batida · '+pct(PCT_META,1);
   const mm=document.getElementById('mfMeta'); if(mm)mm.textContent=brl(META_MES);
   /* contadores e textos derivados das constantes, sem números repetidos no HTML */
-  const alc=document.getElementById('mfAlc'); if(alc)alc.dataset.to=TOTAL_SET.toFixed(2);
+  const alc=document.getElementById('mfAlc'); if(alc)alc.dataset.to=TOT.out.toFixed(2);
   const sup=document.getElementById('mfSup'); if(sup){sup.dataset.to=Math.abs(SUPERAVIT).toFixed(2);sup.dataset.prefix=SUPERAVIT>=0?'+':'-';}
-  const bind={qtd:nf0(QTD_SET),ticket:brl(TICKET),metaK:'R$ '+nf0(META_MES/1000)+' mil'};
+  const bind={qtd:nf0(QTD.out),comp:nf0(CRC.total),metaK:'R$ '+nf0(META_MES/1000)+' mil'};
   document.querySelectorAll('[data-bind]').forEach(n=>{const v=bind[n.dataset.bind];if(v!=null)n.textContent=v;});
 }
-function genero(){donut('genero',PUB.genero);}
-function idade(){ageBars('idade',PUB.idade);}
-function cidPublicoR(){renderCities('cidPublico','cidPublicoMore','cidPublicoBtn',PUB.cidades.map((c,i)=>({k:c.k,v:c.v,color:c.k==='Outras cidades'?'--text-faint':(i===0?'--brand':'--c-raphael')})),6,{valFmt:v=>pct(v,1)});}
-function cidLinkR(){renderCities('hCidade','hCidadeMore','hCidadeBtn',WPP.cidades.map((c,i)=>({k:c.k,v:c.v,ext:c.ext,color:i===0?'--brand':(c.ext?'--c-google':'--c-raphael')})),6,{base:WPP.cidBase});}
-function partOrg(){pbars('partOrg',[{label:'Agosto',pct:PART_A,dec:2},{label:'Setembro',pct:PART_S,dec:2}]);}
-function pbars(elId,rows){const el=document.getElementById(elId);if(!el)return;el.innerHTML=rows.map(r=>`<div class="pbar"><div class="top"><b>${r.label}</b><span class="pv">${pct(r.pct,r.dec||1)}</span></div><div class="track"><div class="fill hb-fill" style="--w:${r.pct.toFixed(2)}%"></div></div></div>`).join('');}
-register(chartIG);register(chartWpp);register(hDisp);register(hSO);register(hPais);register(hRank);register(qtdOrig);register(ticketOrig);register(renderSlope);register(renderPaired);register(genero);register(idade);register(cidPublicoR);register(cidLinkR);register(partOrg);register(renderMsum);register(()=>gauge('gauge'));register(renderMeta);
+function genero(){pies('genero',PUB.genero,[190,118]);const h=document.querySelector('#genero .pie-leg .hd span:nth-child(2)');if(h)h.textContent='Gênero';}
+function idade(){const rows=PUB.idade.map((r,i)=>({k:r.k,c:CAT[i],set:r.set,out:r.out}));
+  pies('idadePie',rows,[190,118]);
+  lineMes('idadeLn',rows.map(r=>({name:r.k,c:r.c,vals:{set:r.set,out:r.out}})),{months:['set','out'],fmt:v=>pct(v,1),axis:v=>pct(v,0),zero:true,endLabels:true,w:1000,h:330,aria:'Faixa etária por mês'});}
+function linhasVisao(){
+  lineMes('lnSeg',[{name:'Seguidores',c:'--m-out',vals:{set:GROWTH.set,out:GROWTH.para}}],{aria:'Seguidores por mês'});
+  lineMes('lnFat',[{name:'Faturamento',c:'--brand',vals:{set:TOT.set,out:TOT.out}}],{months:['set','out'],fmt:brl,axis:v=>'R$ '+nf0(v/1000)+' mil',pL:72,refs:[{y:META_MES,label:'Meta R$ 300 mil',c:'--gold'}],aria:'Faturamento por mês com linha da meta'});
+}
+function linhasIG(){
+  const el=document.getElementById('igLines'); if(!el)return;
+  el.innerHTML=IGM.map(m=>{const b=m.v.set,c=m.v.out;
+    return `<div class="panel lpanel"><div class="panel__h"><h3>${m.l}</h3><span class="rec">${c!=null?'outubro':'último mês: setembro'}</span></div>
+      <div class="big"><b class="${c!=null?'g':''}">${nf0(c!=null?c:b)}</b>${c!=null?deltaChip(vpct(b,c))+'<span>vs setembro</span>':'<span>setembro · outubro sem dado</span>'}</div>
+      <div class="chart lchart" id="ig_${m.k}"></div></div>`;}).join('');
+  IGM.forEach((m,i)=>lineMes('ig_'+m.k,[{name:m.l,c:i===4?'--m-out':'--m-set',vals:m.v}],{fmt:m.k==='views'||m.k==='reach'?milK:nf0,axis:m.k==='views'||m.k==='reach'?milK:nf0,w:380,h:230,pL:56,aria:m.l+' por mês'}));
+}
+function linhaWpp(){lineMes('lnWpp',[{name:'Cliques',c:'--brand',vals:WPP_MES}],{months:['set','out'],zero:true,w:1000,h:260,aria:'Cliques no link por mês'});}
+function cidPublicoR(){mbars('cidPublico',PUB.cidades.map((r,i)=>({k:r.k,c:CAT[i],v:{set:r.set,out:r.out}})),{fmt:v=>pct(v,1),mode:'pp'});}
+function cidLinkR(){renderCities('hCidade','hCidadeMore','hCidadeBtn',WPP.cidades.map((c,i)=>({k:c.k,v:c.v,color:CAT[i%CAT.length]})),6,{base:WPP.out.total});}
+function partOrg(){pbars('partOrg',SLOPE_M.map(m=>({label:MES[m].l,pct:PART[m],dec:2,c:MES[m].c})));}
+function pbars(elId,rows){const el=document.getElementById(elId);if(!el)return;el.innerHTML=rows.map(r=>`<div class="pbar"><div class="top"><b>${r.label}</b><span class="pv">${pct(r.pct,r.dec||1)}</span></div><div class="track"><div class="fill hb-fill" style="--w:${r.pct.toFixed(2)}%${r.c?`;background:var(${r.c})`:''}"></div></div></div>`).join('');}
+register(linhasVisao);register(linhasIG);register(linhaWpp);register(hDisp);register(hSO);register(hPais);register(hFonte);register(fatOrig);register(qtdOrig);register(ticketOrig);register(funil);register(renderSlope);register(renderPaired);register(genero);register(idade);register(cidPublicoR);register(cidLinkR);register(partOrg);register(()=>gauge('gauge'));register(renderMeta);
 
-function renderLegIG(){const el=document.getElementById('legIG');if(el)el.innerHTML=`<div class="lg"><i style="background:${cssv('--c-ago')}"></i>Agosto</div><div class="lg"><i style="background:${cssv('--c-set')}"></i>Setembro</div>`;}
-renderLegIG();
-document.getElementById('tabMetric').innerHTML=[['views','Visualizações'],['reach','Alcance'],['inter','Interações'],['visits','Visitas'],['fol','Seguidores']].map(([k,l],i)=>`<button type="button" class="${i===0?'on':''}" data-m="${k}" aria-pressed="${i===0}">${l}</button>`).join('');
-function setTab(group,btn){document.querySelectorAll('#'+group+' button').forEach(x=>{const on=x===btn;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});}
-document.getElementById('tabMetric').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;igMetric=b.dataset.m;setTab('tabMetric',b);chartIG();const el=document.getElementById('chartIG');chartInit(el);chartPlay(el);});
-document.getElementById('tabWpp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;wppSerie=b.dataset.s;setTab('tabWpp',b);chartWpp();const el=document.getElementById('chartWpp');chartInit(el);chartPlay(el);});
-function renderSlopeLegend(){const el=document.getElementById('slopeLegend');if(!el)return;el.innerHTML=CANAIS.map(c=>{const dif=c.set-c.ago,up=dif>=0,col=up?'var(--pos)':'var(--neg)';return `<button type="button" class="chip ${hiddenCh.has(c.key)?'off':''}" data-k="${c.key}" aria-pressed="${!hiddenCh.has(c.key)}"><i style="background:${cssv(c.color)}"></i>${c.name}<span class="dd" style="color:${col}">${up?'↑':'↓'} ${brl(Math.abs(dif))}</span></button>`;}).join('');}
+function renderSlopeLegend(){const el=document.getElementById('slopeLegend');if(!el)return;el.innerHTML=CANAIS.map(c=>{const dif=c.out-c.set,up=dif>=0,col=up?'var(--pos)':'var(--neg)';return `<button type="button" class="chip ${hiddenCh.has(c.key)?'off':''}" data-k="${c.key}" aria-pressed="${!hiddenCh.has(c.key)}"><i style="background:${cssv(c.color)}"></i>${c.name}<span class="dd" style="color:${col}">${up?'↑':'↓'} ${brl(Math.abs(dif))}</span></button>`;}).join('');}
 renderSlopeLegend();
 document.getElementById('slopeLegend').addEventListener('click',e=>{const chip=e.target.closest('.chip');if(!chip)return;const k=chip.dataset.k;const on=CANAIS.filter(c=>!hiddenCh.has(c.key));if(hiddenCh.has(k))hiddenCh.delete(k);else if(on.length>1)hiddenCh.add(k);renderSlopeLegend();renderSlope();renderPaired();const el=document.getElementById('slope');chartInit(el);chartPlay(el);});
 
